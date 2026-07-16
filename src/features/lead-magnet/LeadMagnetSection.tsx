@@ -16,7 +16,7 @@ interface LeadMagnetSectionProps {
 export function LeadMagnetSection({ onOpenAgent }: LeadMagnetSectionProps) {
   const meen = agents.meen;
   const tags = meen.skills.slice(0, 3).map((skill) => skill.title);
-  const lead = useLeadCapture();
+  const lead = useLeadCapture({ agentId: meen.id, source: "lead-magnet" });
 
   return (
     <Section
@@ -84,6 +84,7 @@ export function LeadMagnetSection({ onOpenAgent }: LeadMagnetSectionProps) {
         pickedRole={meen.role}
         email={lead.email}
         submitted={lead.submitted}
+        submitting={lead.submitting}
         error={lead.error}
         onEmailChange={lead.updateEmail}
         onSubmit={lead.submit}

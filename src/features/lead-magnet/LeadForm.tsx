@@ -5,6 +5,7 @@ interface LeadFormProps {
   pickedRole: string;
   email: string;
   submitted: boolean;
+  submitting: boolean;
   error: string;
   onEmailChange: (value: string) => void;
   onSubmit: () => void;
@@ -16,6 +17,7 @@ export function LeadForm({
   pickedRole,
   email,
   submitted,
+  submitting,
   error,
   onEmailChange,
   onSubmit,
@@ -57,10 +59,11 @@ export function LeadForm({
                 onChange={(event) => onEmailChange(event.target.value)}
                 placeholder="you@email.com"
                 className={styles.input}
+                disabled={submitting}
               />
             </div>
-            <button type="submit" className={styles.submitButton}>
-              ⬇ ดาวน์โหลดฟรี
+            <button type="submit" className={styles.submitButton} disabled={submitting}>
+              {submitting ? "⏳ กำลังส่ง..." : "⬇ ดาวน์โหลดฟรี"}
             </button>
           </form>
           <p className={styles.disclaimer}>เราจะไม่สแปมคุณ · ยกเลิกรับข่าวได้ทุกเมื่อ</p>

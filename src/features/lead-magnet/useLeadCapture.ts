@@ -4,6 +4,18 @@ import { isValidEmail } from "../../lib/validators";
 interface UseLeadCaptureOptions {
   agentId?: string;
   source?: string;
+  /** When set, the file at this path is downloaded right after the email is saved. */
+  downloadUrl?: string;
+}
+
+function triggerDownload(url: string) {
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "";
+  link.rel = "noopener";
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
 }
 
 async function saveLead(payload: {
@@ -25,7 +37,7 @@ async function saveLead(payload: {
 }
 
 export function useLeadCapture(options: UseLeadCaptureOptions = {}) {
-  const { agentId, source } = options;
+  const { agentId, source, downloadUrl } = options;
   const [email, setEmail] = useState("");
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -57,7 +69,18 @@ export function useLeadCapture(options: UseLeadCaptureOptions = {}) {
     setSubmitted(true);
     setShowUpsell(true);
     setUpsellAccepted(false);
-  }, [email, agentId, source]);
+
+    // Email is saved — start the file download immediately.
+    if (downloadUrl) {
+      triggerDownload(downloadUrl);
+    }
+  }, [email, agentId, source, downloadUrl]);
+
+  const download = useCallback(() => {
+    if (downloadUrl) {
+      triggerDownload(downloadUrl);
+    }
+  }, [downloadUrl]);
 
   const reset = useCallback(() => {
     setSubmitted(false);
@@ -82,6 +105,7 @@ export function useLeadCapture(options: UseLeadCaptureOptions = {}) {
     upsellAccepted,
     updateEmail,
     submit,
+    download,
     reset,
     closeUpsell,
     acceptUpsell,

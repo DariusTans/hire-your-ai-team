@@ -45,4 +45,8 @@ export interface Agent {
   workSamples: AgentWorkSample[];
   /** True only for "มีน" — the free lead-magnet coach with no install footer in its modal. */
   isFreeLead?: boolean;
+  /**
+   * Static path to a downloadable file (served from `public/`). When set, the lead form
+   * triggers an immediate download after saving the email. Used only for the free lead. */
+  downloadUrl?: string;
 }

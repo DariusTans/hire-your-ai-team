@@ -43,6 +43,7 @@ export const agents: Record<Agent["id"], Agent> = {
       { id: "detail-meen-3", placeholder: "ลาก brand story มาวาง", screenshot: purposeAllSkill },
     ],
     isFreeLead: true,
+    downloadUrl: "/downloads/how-to-find-your-purpose.zip",
   },
   atom: {
     id: "atom",

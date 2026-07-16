@@ -16,7 +16,11 @@ interface LeadMagnetSectionProps {
 export function LeadMagnetSection({ onOpenAgent }: LeadMagnetSectionProps) {
   const meen = agents.meen;
   const tags = meen.skills.slice(0, 3).map((skill) => skill.title);
-  const lead = useLeadCapture({ agentId: meen.id, source: "lead-magnet" });
+  const lead = useLeadCapture({
+    agentId: meen.id,
+    source: "lead-magnet",
+    downloadUrl: meen.downloadUrl,
+  });
 
   return (
     <Section
@@ -89,6 +93,7 @@ export function LeadMagnetSection({ onOpenAgent }: LeadMagnetSectionProps) {
         onEmailChange={lead.updateEmail}
         onSubmit={lead.submit}
         onReset={lead.reset}
+        onDownload={meen.downloadUrl ? lead.download : undefined}
       />
 
       {lead.showUpsell ? (

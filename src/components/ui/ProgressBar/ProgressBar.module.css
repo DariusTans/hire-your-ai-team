@@ -1,0 +1,11 @@
+.track {
+  height: 12px;
+  background: var(--color-tint-yellow);
+  border: var(--border-sm);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+}

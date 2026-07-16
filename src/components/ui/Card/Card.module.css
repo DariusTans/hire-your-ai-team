@@ -1,0 +1,17 @@
+.card {
+  border: var(--border);
+  border-radius: var(--radius);
+  background: var(--color-white);
+}
+
+.shadow-md {
+  box-shadow: var(--shadow);
+}
+
+.shadow-sm {
+  box-shadow: var(--shadow-sm);
+}
+
+.shadow-none {
+  box-shadow: none;
+}

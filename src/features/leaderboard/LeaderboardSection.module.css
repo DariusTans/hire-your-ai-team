@@ -1,0 +1,44 @@
+.headingWrap {
+  text-align: center;
+}
+
+.liveNote {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--color-white);
+  border: var(--border-sm);
+  color: var(--color-ink);
+  font-size: 14px;
+  font-weight: 400;
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  margin: 0 auto;
+  box-shadow: var(--shadow-xs);
+}
+
+.liveDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--color-green);
+  border: var(--border-sm);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.footnote {
+  text-align: center;
+  max-width: 840px;
+  margin: 22px auto 0;
+  font-size: 13px;
+  color: var(--color-text-muted);
+  font-weight: 300;
+  line-height: 1.6;
+}

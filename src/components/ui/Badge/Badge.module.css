@@ -1,0 +1,41 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.border-sm {
+  border: var(--border-sm);
+}
+
+.border-md {
+  border: var(--border-width) solid var(--color-ink);
+}
+
+.rounded-radius {
+  border-radius: var(--radius);
+}
+
+.rounded-pill {
+  border-radius: 999px;
+}
+
+.size-sm {
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 4px 10px;
+}
+
+.size-md {
+  font-size: 14px;
+  padding: 8px 16px;
+}
+
+.size-xs {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+}

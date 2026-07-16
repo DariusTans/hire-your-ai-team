@@ -1,0 +1,31 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 26, 46, 0.55);
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+  overflow: auto;
+}
+
+.align-start {
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.panel {
+  width: 100%;
+  background: var(--color-bg);
+  border: var(--border);
+  border-radius: var(--radius);
+  box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+}
+
+.panel:focus {
+  outline: none;
+}

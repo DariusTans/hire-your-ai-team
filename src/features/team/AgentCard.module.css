@@ -1,0 +1,54 @@
+.card {
+  padding: 26px;
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0 0 2px;
+}
+
+.role {
+  color: var(--color-accent);
+  font-weight: 600;
+  font-size: 14px;
+  margin: 0 0 12px;
+}
+
+.summary {
+  color: var(--color-text-body);
+  font-size: 15px;
+  font-weight: 300;
+  margin: 0 0 16px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.installButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 16px;
+  background: var(--color-ink);
+  color: var(--color-white);
+  font-weight: 500;
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}

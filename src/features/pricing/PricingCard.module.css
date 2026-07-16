@@ -1,0 +1,103 @@
+.card {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.highlighted {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-yellow);
+  color: var(--color-ink);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: var(--radius);
+  border: var(--border-sm);
+  white-space: nowrap;
+}
+
+.title {
+  font-size: 21px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.description {
+  color: var(--color-text-body);
+  font-size: 14.5px;
+  font-weight: 300;
+  margin: 0 0 18px;
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 22px;
+}
+
+.price {
+  font-family: var(--font-display), monospace;
+  font-size: 44px;
+  font-weight: 700;
+}
+
+.priceSuffix {
+  color: var(--color-text-muted);
+  font-size: 15px;
+}
+
+.cta {
+  margin-bottom: 24px;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14.5px;
+  font-weight: 300;
+  color: var(--color-text-body);
+}
+
+.features li {
+  display: flex;
+  gap: 9px;
+}
+
+.check {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.highlighted .title,
+.highlighted .price {
+  color: var(--color-white);
+}
+
+.highlighted .priceSuffix {
+  color: var(--color-white);
+  opacity: 0.9;
+}
+
+.highlighted .description {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.highlighted .features {
+  color: var(--color-white);
+}
+
+.highlighted .check {
+  color: var(--color-white);
+}

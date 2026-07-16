@@ -1,0 +1,80 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 15px 20px;
+}
+
+.rankBox {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display), monospace;
+  font-weight: 700;
+  color: var(--color-ink);
+  background: var(--color-white);
+  border: var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-xs);
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.nameRow {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--color-ink);
+}
+
+.role {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  font-weight: 300;
+}
+
+.stats {
+  flex: 0 0 auto;
+  text-align: right;
+  min-width: 92px;
+}
+
+.hires {
+  font-family: var(--font-display), monospace;
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--color-ink);
+  line-height: 1;
+}
+
+.hiresLabel {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  margin: 2px 0 6px;
+}
+
+.trend {
+  display: inline-block;
+  background: var(--color-green);
+  border: var(--border-sm);
+  color: var(--color-ink);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}

@@ -1,0 +1,76 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--color-bg);
+  border-bottom: var(--border);
+}
+
+.inner {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 14px var(--container-padding);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--color-ink);
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius);
+  background: var(--color-accent);
+  border: var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  box-shadow: var(--shadow-xs);
+}
+
+.brandName {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.navLink {
+  color: var(--color-ink);
+}
+
+.cta {
+  background: var(--color-accent);
+  color: var(--color-white);
+  padding: 9px 18px;
+  border-radius: var(--radius);
+  border: var(--border);
+  font-weight: 600;
+  font-size: 15px;
+  box-shadow: var(--shadow-xs);
+}
+
+.cta:hover {
+  color: var(--color-white);
+}
+
+@media (max-width: 768px) {
+  .links a:not(.cta) {
+    display: none;
+  }
+}

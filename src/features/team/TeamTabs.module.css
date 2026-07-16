@@ -1,0 +1,30 @@
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 16px;
+  margin-bottom: 40px;
+}
+
+.tab {
+  padding: 11px 20px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  font-family: inherit;
+  border: var(--border);
+  white-space: nowrap;
+  transition: transform 0.1s ease;
+  background: var(--color-white);
+  color: var(--color-ink);
+  box-shadow: none;
+}
+
+.active {
+  background: var(--color-accent);
+  color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+  transform: translate(-1px, -1px);
+}

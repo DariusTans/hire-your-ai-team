@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style data-omelette-print-defaults>
+@media print {
+  @page { margin: 0.5in; }
+  h1, h2, h3, h4, h5, h6 { break-after: avoid; }
+  figure, table, pre, blockquote, img, svg, tr, [class~="card" i] { break-inside: avoid; }
+  img, svg { max-width: 100%; }
+  p { orphans: 3; widows: 3; }
+}
+</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #FFF8E7; color: #1A1A2E; font-family: "Kanit", system-ui, sans-serif; font-weight: 300; -webkit-font-smoothing: antialiased; line-height: 1.6; }
+  a { color: #1A1A2E; text-decoration: none; }
+  a:hover { color: #FF5A5F; }
+  img { image-rendering: pixelated; }
+  ::selection { background: #FFD23F; }
+  @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+</style>
+</helmet>
+
+<div style="{{ themeVars }}">
+<div style="min-height:100vh;background-color:var(--bg,#FFF8E7);background-image:radial-gradient(rgba(26,26,46,0.06) 1.5px,transparent 1.5px);background-size:11px 11px;">
+
+  <!-- NAV -->
+  <nav style="position:sticky;top:0;z-index:50;background:#FFF8E7;border-bottom:3px solid #1A1A2E;">
+    <div style="max-width:1180px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+      <a href="#top" style="display:flex;align-items:center;gap:11px;color:#1A1A2E;">
+        <span style="width:34px;height:34px;border-radius:var(--radius,4px);background:var(--accent,#FF5A5F);border:3px solid #1A1A2E;display:flex;align-items:center;justify-content:center;font-size:17px;box-shadow:3px 3px 0 #1A1A2E;">🤖</span>
+        <span style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:22px;">AI Team</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:26px;font-size:15px;font-weight:400;">
+        <a href="#team" style="color:#1A1A2E;">ทีมของเรา</a>
+        <a href="#ranking" style="color:#1A1A2E;">อันดับ</a>
+        <a href="#how" style="color:#1A1A2E;">วิธีใช้งาน</a>
+        <a href="#work" style="color:#1A1A2E;">ตัวอย่างงาน</a>
+        <a href="#pricing" style="color:#1A1A2E;">ราคา</a>
+        <a href="#install" style="background:var(--accent,#FF5A5F);color:#fff;padding:9px 18px;border-radius:var(--radius,4px);border:3px solid #1A1A2E;font-weight:600;box-shadow:3px 3px 0 #1A1A2E;">ติดตั้งเลย</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="top" style="max-width:1180px;margin:0 auto;padding:66px 28px 36px;text-align:center;">
+    <div style="display:inline-flex;align-items:center;gap:9px;background:#fff;border:3px solid #1A1A2E;color:#1A1A2E;font-size:13.5px;font-weight:500;padding:8px 16px;border-radius:var(--radius,4px);margin-bottom:28px;box-shadow:4px 4px 0 #1A1A2E;">
+      <span style="width:10px;height:10px;background:var(--accent,#FF5A5F);border:2px solid #1A1A2E;"></span>
+      ทำงานบน Claude · ติดตั้งเป็นปลั๊กอินในคลิกเดียว
+    </div>
+    <h1 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:62px;line-height:1.28;letter-spacing:0;margin:0 auto 22px;max-width:920px;color:#1A1A2E;">
+      จ้างทีม <span style="color:var(--accent,#FF5A5F);text-shadow:3px 3px 0 #1A1A2E;">AI</span> มืออาชีพ<br>มาลุยงานให้ธุรกิจคุณ
+    </h1>
+    <p style="font-size:20px;line-height:1.6;color:#3A3A52;font-weight:300;max-width:660px;margin:0 auto 34px;">
+      ทีม AI ครบวงจรที่ติดตั้งบน Claude ได้ในคลิกเดียว ไม่ต้องจ้างพนักงานประจำ ไม่ต้องรอสัมภาษณ์ เริ่มด้วยทีมพัฒนาซอฟต์แวร์ — Content, Sales และ Marketing กำลังตามมา
+    </p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:10px;">
+      <a href="#install" style="background:var(--accent,#FF5A5F);color:#fff;font-weight:600;font-size:17px;padding:15px 30px;border-radius:var(--radius,4px);border:3px solid #1A1A2E;box-shadow:var(--shadow-sm,4px 4px 0 #1A1A2E);">ติดตั้งทีม AI ของคุณ</a>
+      <a href="#team" style="background:#fff;color:#1A1A2E;font-weight:600;font-size:17px;padding:15px 30px;border-radius:var(--radius,4px);border:3px solid #1A1A2E;box-shadow:var(--shadow-sm,4px 4px 0 #1A1A2E);">ดูทีมทั้งหมด →</a>
+    </div>
+    <p style="font-size:14px;color:#6A6A82;margin-top:16px;font-weight:300;">เริ่มฟรี · ไม่ต้องใช้บัตรเครดิต</p>
+  </header>
+
+  <!-- HERO STAGE -->
+  <section style="max-width:1180px;margin:0 auto;padding:8px 28px 64px;">
+    <div style="background:#FFD23F;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:44px 0 0;overflow:hidden;">
+      <div style="display:flex;width:max-content;align-items:flex-end;padding:0 34px;animation:marquee 52s linear infinite;" style-hover="animation-play-state:paused;">
+        <sc-for list="{{ heroTeam }}" as="m">
+          <div style="flex:0 0 auto;margin-right:clamp(30px,4.6vw,68px);display:flex;flex-direction:column;align-items:center;gap:13px;">
+            <sc-if value="{{ m.isImg }}">
+              {{ m.avatarImg }}
+            </sc-if>
+            <sc-if value="{{ m.isSlot }}">
+              <div style="width:128px;height:198px;background:{{ m.bg }};border:3px solid #1A1A2E;border-radius:var(--radius,4px);overflow:hidden;position:relative;box-shadow:4px 4px 0 rgba(26,26,46,0.22);">
+                <image-slot id="{{ m.slotId }}" shape="rect" placeholder="{{ m.ph }}"></image-slot>
+              </div>
+            </sc-if>
+            <figcaption style="font-size:12px;color:#1A1A2E;font-weight:500;background:#fff;border:2px solid #1A1A2E;padding:3px 9px;border-radius:var(--radius,4px);white-space:nowrap;">{{ m.caption }}</figcaption>
+          </div>
+        </sc-for>
+        <sc-for list="{{ heroTeam }}" as="m">
+          <div aria-hidden="true" style="flex:0 0 auto;margin-right:clamp(30px,4.6vw,68px);display:flex;flex-direction:column;align-items:center;gap:13px;">
+            <sc-if value="{{ m.isImg }}">
+              {{ m.avatarImg }}
+            </sc-if>
+            <sc-if value="{{ m.isSlot }}">
+              <div style="width:128px;height:198px;background:{{ m.bg }};border:3px solid #1A1A2E;border-radius:var(--radius,4px);overflow:hidden;position:relative;box-shadow:4px 4px 0 rgba(26,26,46,0.22);">
+                <image-slot id="{{ m.slotId }}" shape="rect" placeholder="{{ m.ph }}"></image-slot>
+              </div>
+            </sc-if>
+            <figcaption style="font-size:12px;color:#1A1A2E;font-weight:500;background:#fff;border:2px solid #1A1A2E;padding:3px 9px;border-radius:var(--radius,4px);white-space:nowrap;">{{ m.caption }}</figcaption>
+          </div>
+        </sc-for>
+      </div>
+      <div style="height:22px;background:#06D6A0;border-top:3px solid #1A1A2E;margin:18px 0 0;"></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" style="max-width:1180px;margin:0 auto;padding:56px 28px;">
+    <div style="text-align:center;margin-bottom:48px;">
+      <p style="font-family:'Pixelify Sans','Kanit',sans-serif;text-transform:uppercase;letter-spacing:0.06em;font-size:15px;font-weight:600;color:var(--accent,#FF5A5F);margin:0 0 12px;">// เริ่มใน 3 ขั้นตอน</p>
+      <h2 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:40px;margin:0;">ได้ทีมมาทำงานง่ายกว่าที่คิด</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;">
+      <div style="background:#4CC9F0;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:30px;">
+        <div style="font-family:'Pixelify Sans',monospace;width:52px;height:52px;border-radius:var(--radius,4px);background:#fff;border:3px solid #1A1A2E;color:#1A1A2E;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24px;margin-bottom:18px;">1</div>
+        <h3 style="font-size:21px;font-weight:600;margin:0 0 8px;">เลือกทีมที่ใช่</h3>
+        <p style="color:#1A1A2E;font-size:15.5px;font-weight:300;margin:0;">เลือก agent ที่ตรงกับงานของคุณ จะเอาทั้งทีมหรือแค่บางคนก็ได้</p>
+      </div>
+      <div style="background:#FFD23F;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:30px;">
+        <div style="font-family:'Pixelify Sans',monospace;width:52px;height:52px;border-radius:var(--radius,4px);background:#fff;border:3px solid #1A1A2E;color:#1A1A2E;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24px;margin-bottom:18px;">2</div>
+        <h3 style="font-size:21px;font-weight:600;margin:0 0 8px;">ติดตั้งบน Claude</h3>
+        <p style="color:#1A1A2E;font-size:15.5px;font-weight:300;margin:0;">กดติดตั้งปลั๊กอิน เชื่อมกับ Claude ของคุณได้ในไม่กี่วินาที</p>
+      </div>
+      <div style="background:#FF7BAC;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:30px;">
+        <div style="font-family:'Pixelify Sans',monospace;width:52px;height:52px;border-radius:var(--radius,4px);background:#fff;border:3px solid #1A1A2E;color:#1A1A2E;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24px;margin-bottom:18px;">3</div>
+        <h3 style="font-size:21px;font-weight:600;margin:0 0 8px;">สั่งงานได้เลย</h3>
+        <p style="color:#1A1A2E;font-size:15.5px;font-weight:300;margin:0;">บอกงานเป็นภาษาคน ทีม AI ลงมือทำและส่งผลลัพธ์กลับมาให้</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEET THE TEAM -->
+  <section id="team" style="max-width:1180px;margin:0 auto;padding:56px 28px;">
+    <div style="text-align:center;margin-bottom:36px;">
+      <p style="font-family:'Pixelify Sans','Kanit',sans-serif;text-transform:uppercase;letter-spacing:0.06em;font-size:15px;font-weight:600;color:var(--accent,#FF5A5F);margin:0 0 12px;">// ทีมของเรา</p>
+      <h2 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:40px;margin:0 0 14px;">เลือกทีม AI ที่คุณต้องการ</h2>
+      <p style="color:#3A3A52;font-size:18px;font-weight:300;max-width:580px;margin:0 auto;">เริ่มด้วยทีมพัฒนาซอฟต์แวร์ที่พร้อมใช้งานแล้ววันนี้ อีกหลายทีมกำลังตามมา</p>
+      <p style="display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid #1A1A2E;color:#1A1A2E;font-size:14px;font-weight:400;padding:8px 16px;border-radius:var(--radius,4px);margin:18px auto 0;box-shadow:3px 3px 0 #1A1A2E;">🧩 ติดตั้งทีละ agent หรือยกทั้งทีมเป็นชุดก็ได้</p>
+    </div>
+
+    <!-- TEAM TABS -->
+    <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:40px;">
+      <button onClick="{{ setSoftware }}" style="{{ tabSoftware }}">💻 ทีมพัฒนาซอฟต์แวร์</button>
+      <button onClick="{{ setContent }}" style="{{ tabContent }}">✍️ Content Team</button>
+      <button onClick="{{ setSales }}" style="{{ tabSales }}">🤝 Sales Team</button>
+      <button onClick="{{ setMarketing }}" style="{{ tabMarketing }}">📣 Marketing Team</button>
+    </div>
+
+    <sc-if value="{{ isSoftware }}" hint-placeholder-val="{{ true }}">
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:22px;">
+
+      <!-- อะตอม -->
+      <article style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:26px;display:flex;gap:22px;align-items:flex-start;">
+        <div style="flex:0 0 auto;width:120px;height:168px;background:#FFD23F;border:3px solid #1A1A2E;border-radius:var(--radius,4px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;">
+          <img src="assets/ceo.png" alt="อะตอม" style="height:148px;width:auto;">
+        </div>
+        <div style="flex:1;min-width:0;">
+          <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:23px;font-weight:700;margin:0 0 2px;">อะตอม</h3>
+          <p style="color:var(--accent,#FF5A5F);font-weight:600;font-size:14px;margin:0 0 12px;">หัวหน้าทีม / Orchestrator</p>
+          <p style="color:#3A3A52;font-size:15px;font-weight:300;margin:0 0 16px;">รับโจทย์จากคุณ แตกเป็นแผนงาน แล้วสั่งการทีมที่เหลือให้ลงมือ พร้อมสรุปความคืบหน้าให้ฟัง</p>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;">
+            <span style="background:#FFD23F;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">วางแผนงาน</span>
+            <span style="background:#FFD23F;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">สั่งการทีม</span>
+            <span style="background:#FFD23F;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">สรุปผลลัพธ์</span>
+          </div>
+          <button data-agent="atom" onClick="{{ openDetail }}" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;background:#1A1A2E;color:#fff;font-weight:500;font-size:13px;padding:8px 14px;border-radius:var(--radius,4px);border:none;font-family:inherit;cursor:pointer;">＋ ติดตั้ง agent นี้</button>
+        </div>
+      </article>
+
+      <!-- พีท -->
+      <article style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:26px;display:flex;gap:22px;align-items:flex-start;">
+        <div style="flex:0 0 auto;width:120px;height:168px;background:#4CC9F0;border:3px solid #1A1A2E;border-radius:var(--radius,4px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;">
+          <img src="assets/pm.png" alt="พีท" style="height:162px;width:auto;">
+        </div>
+        <div style="flex:1;min-width:0;">
+          <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:23px;font-weight:700;margin:0 0 2px;">แพร</h3>
+          <p style="color:var(--accent,#FF5A5F);font-weight:600;font-size:14px;margin:0 0 12px;">โปรเจกต์เมเนเจอร์</p>
+          <p style="color:#3A3A52;font-size:15px;font-weight:300;margin:0 0 16px;">วางไทม์ไลน์ จัดลำดับงาน เขียน spec ให้ชัด แล้วคอยติดตามให้ทุกอย่างเดินตามแผน</p>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;">
+            <span style="background:#4CC9F0;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">ไทม์ไลน์</span>
+            <span style="background:#4CC9F0;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">เขียน spec / PRD</span>
+            <span style="background:#4CC9F0;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">ติดตามงาน</span>
+          </div>
+          <button data-agent="prae" onClick="{{ openDetail }}" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;background:#1A1A2E;color:#fff;font-weight:500;font-size:13px;padding:8px 14px;border-radius:var(--radius,4px);border:none;font-family:inherit;cursor:pointer;">＋ ติดตั้ง agent นี้</button>
+        </div>
+      </article>
+
+      <!-- มิ้นท์ -->
+      <article style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:26px;display:flex;gap:22px;align-items:flex-start;">
+        <div style="flex:0 0 auto;width:120px;height:168px;background:#FF7BAC;border:3px solid #1A1A2E;border-radius:var(--radius,4px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;">
+          <img src="assets/designer.png" alt="มิ้นท์" style="height:158px;width:auto;">
+        </div>
+        <div style="flex:1;min-width:0;">
+          <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:23px;font-weight:700;margin:0 0 2px;">มิ้นท์</h3>
+          <p style="color:var(--accent,#FF5A5F);font-weight:600;font-size:14px;margin:0 0 12px;">โปรดักต์ดีไซเนอร์</p>
+          <p style="color:#3A3A52;font-size:15px;font-weight:300;margin:0 0 16px;">ออกแบบ UI/UX ทำ flow และ prototype ให้หน้าตาสวยและใช้งานง่าย ก่อนส่งต่อให้ทีมโค้ด</p>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;">
+            <span style="background:#FF7BAC;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">UI / UX</span>
+            <span style="background:#FF7BAC;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">Wireframe</span>
+            <span style="background:#FF7BAC;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">Prototype</span>
+          </div>
+          <button data-agent="mint" onClick="{{ openDetail }}" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;background:#1A1A2E;color:#fff;font-weight:500;font-size:13px;padding:8px 14px;border-radius:var(--radius,4px);border:none;font-family:inherit;cursor:pointer;">＋ ติดตั้ง agent นี้</button>
+        </div>
+      </article>
+
+      <!-- แบงค์ -->
+      <article style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:26px;display:flex;gap:22px;align-items:flex-start;">
+        <div style="flex:0 0 auto;width:120px;height:168px;background:#06D6A0;border:3px solid #1A1A2E;border-radius:var(--radius,4px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;">
+          <img src="assets/backend.png" alt="แบงค์" style="height:162px;width:auto;">
+        </div>
+        <div style="flex:1;min-width:0;">
+          <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:23px;font-weight:700;margin:0 0 2px;">แบงค์</h3>
+          <p style="color:var(--accent,#FF5A5F);font-weight:600;font-size:14px;margin:0 0 12px;">แบ็กเอนด์เอนจิเนียร์</p>
+          <p style="color:#3A3A52;font-size:15px;font-weight:300;margin:0 0 16px;">สร้าง API ออกแบบฐานข้อมูล ทำระบบ auth และเชื่อมต่อ service ต่างๆ ให้หลังบ้านแน่นหนา</p>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;">
+            <span style="background:#06D6A0;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">API</span>
+            <span style="background:#06D6A0;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">ฐานข้อมูล</span>
+            <span style="background:#06D6A0;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">Deploy</span>
+          </div>
+          <button data-agent="bank" onClick="{{ openDetail }}" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;background:#1A1A2E;color:#fff;font-weight:500;font-size:13px;padding:8px 14px;border-radius:var(--radius,4px);border:none;font-family:inherit;cursor:pointer;">＋ ติดตั้ง agent นี้</button>
+        </div>
+      </article>
+
+      <!-- เฟรม -->
+      <article style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:26px;display:flex;gap:22px;align-items:flex-start;">
+        <div style="flex:0 0 auto;width:120px;height:168px;background:#B57BFF;border:3px solid #1A1A2E;border-radius:var(--radius,4px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;">
+          <img src="assets/frontend.png" alt="เฟรม" style="height:162px;width:auto;">
+        </div>
+        <div style="flex:1;min-width:0;">
+          <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:23px;font-weight:700;margin:0 0 2px;">เฟรม</h3>
+          <p style="color:var(--accent,#FF5A5F);font-weight:600;font-size:14px;margin:0 0 12px;">ฟรอนต์เอนด์เอนจิเนียร์</p>
+          <p style="color:#3A3A52;font-size:15px;font-weight:300;margin:0 0 16px;">เปลี่ยนดีไซน์เป็นหน้าเว็บจริง responsive ทุกจอ เชื่อม API และใส่ลูกเล่น animation ให้ลื่นไหล</p>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;">
+            <span style="background:#B57BFF;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">React / เว็บ</span>
+            <span style="background:#B57BFF;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">Responsive</span>
+            <span style="background:#B57BFF;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">เชื่อม API</span>
+          </div>
+          <button data-agent="frame" onClick="{{ openDetail }}" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;background:#1A1A2E;color:#fff;font-weight:500;font-size:13px;padding:8px 14px;border-radius:var(--radius,4px);border:none;font-family:inherit;cursor:pointer;">＋ ติดตั้ง agent นี้</button>
+        </div>
+      </article>
+
+      <!-- พราว -->
+      <article style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:26px;display:flex;gap:22px;align-items:flex-start;">
+        <div style="flex:0 0 auto;width:120px;height:168px;background:#B57BFF;border:3px solid #1A1A2E;border-radius:var(--radius,4px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;">
+          <img src="assets/brand.png" alt="พราว" style="height:152px;width:auto;">
+        </div>
+        <div style="flex:1;min-width:0;">
+          <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:23px;font-weight:700;margin:0 0 2px;">พราว</h3>
+          <p style="color:var(--accent,#FF5A5F);font-weight:600;font-size:14px;margin:0 0 12px;">Personal Brand Consultant</p>
+          <p style="color:#3A3A52;font-size:15px;font-weight:300;margin:0 0 16px;">วางกลยุทธ์ภาพลักษณ์ส่วนตัว ปั้นโปรไฟล์ให้โดดเด่น จัดโทนเสียงและคอนเทนต์ให้แบรนด์คุณน่าจดจำ</p>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;">
+            <span style="background:#B57BFF;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">กลยุทธ์แบรนด์</span>
+            <span style="background:#B57BFF;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">ปั้นโปรไฟล์</span>
+            <span style="background:#B57BFF;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">วางโทนเสียง</span>
+          </div>
+          <button data-agent="proud" onClick="{{ openDetail }}" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;background:#1A1A2E;color:#fff;font-weight:500;font-size:13px;padding:8px 14px;border-radius:var(--radius,4px);border:none;font-family:inherit;cursor:pointer;">＋ ติดตั้ง agent นี้</button>
+        </div>
+      </article>
+
+      <!-- แฟรงค์ -->
+      <article style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:26px;display:flex;gap:22px;align-items:flex-start;">
+        <div style="flex:0 0 auto;width:120px;height:168px;background:#FF7BAC;border:3px solid #1A1A2E;border-radius:var(--radius,4px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;">
+          <img src="assets/content.png" alt="แฟรงค์" style="height:152px;width:auto;">
+        </div>
+        <div style="flex:1;min-width:0;">
+          <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:23px;font-weight:700;margin:0 0 2px;">แฟรงค์</h3>
+          <p style="color:var(--accent,#FF5A5F);font-weight:600;font-size:14px;margin:0 0 12px;">Content Creator</p>
+          <p style="color:#3A3A52;font-size:15px;font-weight:300;margin:0 0 16px;">คิดไอเดีย เขียนสคริปต์ ถ่ายทำและตัดต่อคอนเทนต์ ทั้งวิดีโอสั้นและโพสต์โซเชียลให้ปังทุกแพลตฟอร์ม</p>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;">
+            <span style="background:#FF7BAC;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">เขียนสคริปต์</span>
+            <span style="background:#FF7BAC;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">วิดีโอสั้น</span>
+            <span style="background:#FF7BAC;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">โซเชียล</span>
+          </div>
+          <button data-agent="frank" onClick="{{ openDetail }}" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;background:#1A1A2E;color:#fff;font-weight:500;font-size:13px;padding:8px 14px;border-radius:var(--radius,4px);border:none;font-family:inherit;cursor:pointer;">＋ ติดตั้ง agent นี้</button>
+        </div>
+      </article>
+
+      <!-- พิกซ์ -->
+      <article style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:26px;display:flex;gap:22px;align-items:flex-start;">
+        <div style="flex:0 0 auto;width:120px;height:168px;background:#06D6A0;border:3px solid #1A1A2E;border-radius:var(--radius,4px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;">
+          <img src="assets/web.png" alt="พิกซ์" style="height:152px;width:auto;">
+        </div>
+        <div style="flex:1;min-width:0;">
+          <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:23px;font-weight:700;margin:0 0 2px;">พิกซ์</h3>
+          <p style="color:var(--accent,#FF5A5F);font-weight:600;font-size:14px;margin:0 0 12px;">Web Designer</p>
+          <p style="color:#3A3A52;font-size:15px;font-weight:300;margin:0 0 16px;">ออกแบบเว็บไซต์ครบจบในที่เดียว ตั้งแต่ layout สไตล์ ไปจนถึงงาน responsive สวยลงตัวทุกหน้าจอ</p>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;">
+            <span style="background:#06D6A0;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">เว็บดีไซน์</span>
+            <span style="background:#06D6A0;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">Layout</span>
+            <span style="background:#06D6A0;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:var(--radius,4px);">Responsive</span>
+          </div>
+          <button data-agent="pix" onClick="{{ openDetail }}" style="display:inline-flex;align-items:center;gap:6px;margin-top:16px;background:#1A1A2E;color:#fff;font-weight:500;font-size:13px;padding:8px 14px;border-radius:var(--radius,4px);border:none;font-family:inherit;cursor:pointer;">＋ ติดตั้ง agent นี้</button>
+        </div>
+      </article>
+
+    </div>
+    </sc-if>
+
+    <sc-if value="{{ isContent }}">
+      <div style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:56px 40px;text-align:center;">
+        <div style="font-size:44px;margin-bottom:14px;">✍️</div>
+        <span style="display:inline-block;background:#FFD23F;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:600;padding:5px 14px;border-radius:var(--radius,4px);margin-bottom:16px;">เร็วๆ นี้</span>
+        <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:30px;margin:0 0 10px;">Content Team</h3>
+        <p style="color:#3A3A52;font-size:16px;font-weight:300;max-width:500px;margin:0 auto 24px;">ทีมสร้างคอนเทนต์ครบวงจร ตั้งแต่คิดไอเดีย เขียนบทความ ทำ SEO ไปจนถึงสคริปต์วิดีโอและโพสต์โซเชียล</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:28px;">
+          <span style="background:#FFF3C4;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">นักเขียนบทความ</span>
+          <span style="background:#FFF3C4;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">SEO Specialist</span>
+          <span style="background:#FFF3C4;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">Social Media</span>
+          <span style="background:#FFF3C4;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">Video Scriptwriter</span>
+        </div>
+        <a href="#install" style="display:inline-block;background:#fff;color:#1A1A2E;border:3px solid #1A1A2E;font-weight:600;padding:12px 26px;border-radius:var(--radius,4px);box-shadow:var(--shadow-sm,4px 4px 0 #1A1A2E);">แจ้งเตือนเมื่อเปิดให้ใช้</a>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ isSales }}">
+      <div style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:56px 40px;text-align:center;">
+        <div style="font-size:44px;margin-bottom:14px;">🤝</div>
+        <span style="display:inline-block;background:#4CC9F0;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:600;padding:5px 14px;border-radius:var(--radius,4px);margin-bottom:16px;">เร็วๆ นี้</span>
+        <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:30px;margin:0 0 10px;">Sales Team</h3>
+        <p style="color:#3A3A52;font-size:16px;font-weight:300;max-width:500px;margin:0 auto 24px;">ทีมขายที่ช่วยหาลูกค้า เขียนอีเมลปิดการขาย ตอบแชท และทำใบเสนอราคาให้อัตโนมัติ</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:28px;">
+          <span style="background:#DFF6FF;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">Lead Hunter</span>
+          <span style="background:#DFF6FF;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">Email Closer</span>
+          <span style="background:#DFF6FF;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">Chat Support</span>
+          <span style="background:#DFF6FF;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">Quote Maker</span>
+        </div>
+        <a href="#install" style="display:inline-block;background:#fff;color:#1A1A2E;border:3px solid #1A1A2E;font-weight:600;padding:12px 26px;border-radius:var(--radius,4px);box-shadow:var(--shadow-sm,4px 4px 0 #1A1A2E);">แจ้งเตือนเมื่อเปิดให้ใช้</a>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ isMarketing }}">
+      <div style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:56px 40px;text-align:center;">
+        <div style="font-size:44px;margin-bottom:14px;">📣</div>
+        <span style="display:inline-block;background:#FF7BAC;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12.5px;font-weight:600;padding:5px 14px;border-radius:var(--radius,4px);margin-bottom:16px;">เร็วๆ นี้</span>
+        <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:30px;margin:0 0 10px;">Marketing Team</h3>
+        <p style="color:#3A3A52;font-size:16px;font-weight:300;max-width:500px;margin:0 auto 24px;">ทีมการตลาดที่วางแผนแคมเปญ ยิงแอด วิเคราะห์ผล และหาแนวทาง growth ให้ธุรกิจโตต่อเนื่อง</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:28px;">
+          <span style="background:#FFF0F6;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">Campaign Planner</span>
+          <span style="background:#FFF0F6;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">Ads Specialist</span>
+          <span style="background:#FFF0F6;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">Data Analyst</span>
+          <span style="background:#FFF0F6;border:2px solid #1A1A2E;color:#1A1A2E;font-size:13px;padding:5px 12px;border-radius:var(--radius,4px);">Growth Hacker</span>
+        </div>
+        <a href="#install" style="display:inline-block;background:#fff;color:#1A1A2E;border:3px solid #1A1A2E;font-weight:600;padding:12px 26px;border-radius:var(--radius,4px);box-shadow:var(--shadow-sm,4px 4px 0 #1A1A2E);">แจ้งเตือนเมื่อเปิดให้ใช้</a>
+      </div>
+    </sc-if>
+  </section>
+
+  <!-- LEADERBOARD -->
+  <section id="ranking" style="max-width:1180px;margin:0 auto;padding:56px 28px;">
+    <div style="text-align:center;margin-bottom:40px;">
+      <p style="font-family:'Pixelify Sans','Kanit',sans-serif;text-transform:uppercase;letter-spacing:0.06em;font-size:15px;font-weight:600;color:var(--accent,#FF5A5F);margin:0 0 12px;">// อันดับยอดจ้าง</p>
+      <h2 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:40px;margin:0 0 16px;">agent ที่ถูกจ้างมากที่สุด</h2>
+      <p style="display:inline-flex;align-items:center;gap:9px;background:#fff;border:2px solid #1A1A2E;color:#1A1A2E;font-size:14px;font-weight:400;padding:8px 16px;border-radius:var(--radius,4px);margin:0 auto;box-shadow:3px 3px 0 #1A1A2E;"><span style="width:9px;height:9px;border-radius:50%;background:#06D6A0;border:2px solid #1A1A2E;"></span> อัปเดตสด · จำนวนครั้งที่ถูกจ้างเดือนนี้</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px;max-width:840px;margin:0 auto;">
+      <sc-for list="{{ leaderboard }}" as="r">
+        <div style="display:flex;align-items:center;gap:16px;background:{{ r.rowBg }};border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:15px 20px;">
+          <div style="flex:0 0 auto;width:48px;height:48px;display:flex;align-items:center;justify-content:center;font-family:'Pixelify Sans',monospace;font-weight:700;font-size:{{ r.rankSize }};color:#1A1A2E;background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:2px 2px 0 #1A1A2E;">{{ r.rankLabel }}</div>
+          <div style="flex:0 0 auto;width:58px;height:58px;border-radius:50%;overflow:hidden;background:{{ r.avatarBg }};border:3px solid #1A1A2E;display:flex;align-items:flex-end;justify-content:center;position:relative;">
+            <sc-if value="{{ r.isImg }}">
+              {{ r.avatarImg }}
+            </sc-if>
+            <sc-if value="{{ r.isSlot }}">
+              <image-slot id="{{ r.slotId }}" shape="circle" placeholder="รูป"></image-slot>
+            </sc-if>
+          </div>
+          <div style="flex:1;min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:9px;margin-bottom:8px;flex-wrap:wrap;">
+              <span style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:18px;color:#1A1A2E;">{{ r.name }}</span>
+              <span style="font-size:13px;color:#6A6A82;font-weight:300;">{{ r.role }}</span>
+            </div>
+            <div style="height:12px;background:#FFF3C4;border:2px solid #1A1A2E;border-radius:999px;overflow:hidden;">
+              <div style="height:100%;width:{{ r.bar }}%;background:{{ r.barColor }};"></div>
+            </div>
+          </div>
+          <div style="flex:0 0 auto;text-align:right;min-width:92px;">
+            <div style="font-family:'Pixelify Sans',monospace;font-weight:700;font-size:22px;color:#1A1A2E;line-height:1;">{{ r.hires }}</div>
+            <div style="font-size:11px;color:#6A6A82;margin:2px 0 6px;">ครั้ง</div>
+            <span style="display:inline-block;background:#06D6A0;border:2px solid #1A1A2E;color:#1A1A2E;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap;">▲ {{ r.trend }}</span>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+    <p style="text-align:center;max-width:840px;margin:22px auto 0;font-size:13px;color:#6A6A82;font-weight:300;line-height:1.6;">เริ่มเก็บสถิติตั้งแต่ 1 ม.ค. 2026 · ▲ คือยอดจ้างที่เพิ่มขึ้นเทียบกับ 30 วันก่อนหน้า · อัปเดตทุกวัน</p>
+  </section>
+
+  <!-- WORK SHOWCASE -->
+  <section id="work" style="background:var(--accent-2,#4CC9F0);border-top:3px solid #1A1A2E;border-bottom:3px solid #1A1A2E;">
+    <div style="max-width:1180px;margin:0 auto;padding:64px 28px;">
+      <div style="text-align:center;margin-bottom:44px;">
+        <p style="font-family:'Pixelify Sans','Kanit',sans-serif;text-transform:uppercase;letter-spacing:0.06em;font-size:15px;font-weight:600;color:#1A1A2E;margin:0 0 12px;">// ตัวอย่างงานจริง</p>
+        <h2 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:40px;margin:0 0 14px;color:#1A1A2E;">ดูผลลัพธ์ที่แต่ละคนทำได้</h2>
+        <p style="color:#1A1A2E;font-size:18px;font-weight:300;max-width:560px;margin:0 auto;">ลากรูป screenshot ผลงานของคุณมาวางในช่องด้านล่างได้เลย</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+
+        <figure style="margin:0;">
+          <div style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);overflow:hidden;box-shadow:var(--shadow,6px 6px 0 #1A1A2E);">
+            <div style="display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:3px solid #1A1A2E;background:#FFF8E7;">
+              <span style="width:12px;height:12px;border-radius:50%;background:#FF5A5F;border:2px solid #1A1A2E;"></span>
+              <span style="width:12px;height:12px;border-radius:50%;background:#FFD23F;border:2px solid #1A1A2E;"></span>
+              <span style="width:12px;height:12px;border-radius:50%;background:#06D6A0;border:2px solid #1A1A2E;"></span>
+              <div style="margin-left:auto;display:flex;align-items:center;gap:7px;">
+                <span style="font-size:12.5px;color:#1A1A2E;font-weight:500;">มิ้นท์</span>
+                <img src="assets/designer.png" alt="มิ้นท์" style="width:28px;height:28px;border-radius:50%;object-fit:cover;object-position:center top;background:#FF7BAC;border:2px solid #1A1A2E;">
+              </div>
+            </div>
+            <div style="aspect-ratio:4/3;position:relative;">
+              <image-slot id="work-mint" shape="rect" placeholder="ลากรูปงานดีไซน์มาวาง"></image-slot>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;font-size:14.5px;color:#1A1A2E;font-weight:300;"><strong style="font-weight:600;">มิ้นท์</strong> · หน้า Landing + Design system</figcaption>
+        </figure>
+
+        <figure style="margin:0;">
+          <div style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);overflow:hidden;box-shadow:var(--shadow,6px 6px 0 #1A1A2E);">
+            <div style="display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:3px solid #1A1A2E;background:#FFF8E7;">
+              <span style="width:12px;height:12px;border-radius:50%;background:#FF5A5F;border:2px solid #1A1A2E;"></span>
+              <span style="width:12px;height:12px;border-radius:50%;background:#FFD23F;border:2px solid #1A1A2E;"></span>
+              <span style="width:12px;height:12px;border-radius:50%;background:#06D6A0;border:2px solid #1A1A2E;"></span>
+              <div style="margin-left:auto;display:flex;align-items:center;gap:7px;">
+                <span style="font-size:12.5px;color:#1A1A2E;font-weight:500;">เฟรม</span>
+                <img src="assets/frontend.png" alt="เฟรม" style="width:28px;height:28px;border-radius:50%;object-fit:cover;object-position:center top;background:#B57BFF;border:2px solid #1A1A2E;">
+              </div>
+            </div>
+            <div style="aspect-ratio:4/3;position:relative;">
+              <image-slot id="work-frame" shape="rect" placeholder="ลากรูปหน้าเว็บมาวาง"></image-slot>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;font-size:14.5px;color:#1A1A2E;font-weight:300;"><strong style="font-weight:600;">เฟรม</strong> · หน้าเว็บ React ที่ใช้งานได้จริง</figcaption>
+        </figure>
+
+        <figure style="margin:0;">
+          <div style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);overflow:hidden;box-shadow:var(--shadow,6px 6px 0 #1A1A2E);">
+            <div style="display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:3px solid #1A1A2E;background:#FFF8E7;">
+              <span style="width:12px;height:12px;border-radius:50%;background:#FF5A5F;border:2px solid #1A1A2E;"></span>
+              <span style="width:12px;height:12px;border-radius:50%;background:#FFD23F;border:2px solid #1A1A2E;"></span>
+              <span style="width:12px;height:12px;border-radius:50%;background:#06D6A0;border:2px solid #1A1A2E;"></span>
+              <div style="margin-left:auto;display:flex;align-items:center;gap:7px;">
+                <span style="font-size:12.5px;color:#1A1A2E;font-weight:500;">แบงค์</span>
+                <img src="assets/backend.png" alt="แบงค์" style="width:28px;height:28px;border-radius:50%;object-fit:cover;object-position:center top;background:#06D6A0;border:2px solid #1A1A2E;">
+              </div>
+            </div>
+            <div style="aspect-ratio:4/3;position:relative;">
+              <image-slot id="work-bank" shape="rect" placeholder="ลากรูปโค้ด / API มาวาง"></image-slot>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;font-size:14.5px;color:#1A1A2E;font-weight:300;"><strong style="font-weight:600;">แบงค์</strong> · API + ฐานข้อมูลหลังบ้าน</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" style="max-width:1180px;margin:0 auto;padding:64px 28px;">
+    <div style="text-align:center;margin-bottom:48px;">
+      <p style="font-family:'Pixelify Sans','Kanit',sans-serif;text-transform:uppercase;letter-spacing:0.06em;font-size:15px;font-weight:600;color:var(--accent,#FF5A5F);margin:0 0 12px;">// แพ็กเกจ</p>
+      <h2 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:40px;margin:0 0 14px;">เลือกทีมที่เหมาะกับคุณ</h2>
+      <p style="color:#3A3A52;font-size:18px;font-weight:300;max-width:520px;margin:0 auto;">เริ่มฟรี อัปเกรดเมื่อพร้อม ยกเลิกได้ทุกเมื่อ</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch;">
+
+      <div style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:32px;display:flex;flex-direction:column;">
+        <h3 style="font-size:21px;font-weight:600;margin:0 0 6px;">ทดลอง</h3>
+        <p style="color:#3A3A52;font-size:14.5px;font-weight:300;margin:0 0 18px;">ลองจับทีมดูก่อนตัดสินใจ</p>
+        <div style="display:flex;align-items:baseline;gap:6px;margin-bottom:22px;"><span style="font-family:'Pixelify Sans',monospace;font-size:44px;font-weight:700;">฿0</span><span style="color:#6A6A82;font-size:15px;">/ เดือน</span></div>
+        <a href="#install" style="display:block;text-align:center;background:#fff;color:#1A1A2E;border:3px solid #1A1A2E;font-weight:600;padding:12px;border-radius:var(--radius,4px);margin-bottom:24px;box-shadow:var(--shadow-sm,4px 4px 0 #1A1A2E);">เริ่มใช้ฟรี</a>
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;font-size:14.5px;font-weight:300;color:#3A3A52;">
+          <li style="display:flex;gap:9px;"><span style="color:var(--accent,#FF5A5F);font-weight:700;">✓</span> ใช้ได้ 1 agent (อะตอม)</li>
+          <li style="display:flex;gap:9px;"><span style="color:var(--accent,#FF5A5F);font-weight:700;">✓</span> งานพื้นฐานไม่จำกัด</li>
+          <li style="display:flex;gap:9px;"><span style="color:var(--accent,#FF5A5F);font-weight:700;">✓</span> ซัปพอร์ตผ่านชุมชน</li>
+        </ul>
+      </div>
+
+      <div style="background:var(--accent,#FF5A5F);border:3px solid #1A1A2E;border-radius:var(--radius,4px);padding:32px;display:flex;flex-direction:column;position:relative;box-shadow:var(--shadow,6px 6px 0 #1A1A2E);">
+        <span style="position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:#FFD23F;color:#1A1A2E;font-size:12.5px;font-weight:700;padding:5px 14px;border-radius:var(--radius,4px);border:2px solid #1A1A2E;white-space:nowrap;">★ ยอดนิยม</span>
+        <h3 style="font-size:21px;font-weight:600;margin:0 0 6px;color:#fff;">ทีมเต็มวง</h3>
+        <p style="color:rgba(255,255,255,0.9);font-size:14.5px;font-weight:300;margin:0 0 18px;">ได้ครบทั้ง 5 agent ทำงานจริง</p>
+        <div style="display:flex;align-items:baseline;gap:6px;margin-bottom:22px;color:#fff;"><span style="font-family:'Pixelify Sans',monospace;font-size:44px;font-weight:700;">฿590</span><span style="font-size:15px;opacity:.9;">/ เดือน</span></div>
+        <a href="#install" style="display:block;text-align:center;background:#FFD23F;color:#1A1A2E;border:3px solid #1A1A2E;font-weight:700;padding:12px;border-radius:var(--radius,4px);margin-bottom:24px;box-shadow:4px 4px 0 #1A1A2E;">ติดตั้งทั้งทีม</a>
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;font-size:14.5px;font-weight:300;color:#fff;">
+          <li style="display:flex;gap:9px;"><span style="font-weight:700;">✓</span> ครบทั้ง 5 agent</li>
+          <li style="display:flex;gap:9px;"><span style="font-weight:700;">✓</span> งานไม่จำกัด ทำงานประสานกัน</li>
+          <li style="display:flex;gap:9px;"><span style="font-weight:700;">✓</span> เชื่อมกับ Claude ของคุณ</li>
+          <li style="display:flex;gap:9px;"><span style="font-weight:700;">✓</span> ซัปพอร์ตทางอีเมล</li>
+        </ul>
+      </div>
+
+      <div style="background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:32px;display:flex;flex-direction:column;">
+        <h3 style="font-size:21px;font-weight:600;margin:0 0 6px;">สตูดิโอ</h3>
+        <p style="color:#3A3A52;font-size:14.5px;font-weight:300;margin:0 0 18px;">สำหรับทีมที่ต้องการมากกว่านั้น</p>
+        <div style="display:flex;align-items:baseline;gap:6px;margin-bottom:22px;"><span style="font-family:'Pixelify Sans',monospace;font-size:44px;font-weight:700;">฿1,990</span><span style="color:#6A6A82;font-size:15px;">/ เดือน</span></div>
+        <a href="#install" style="display:block;text-align:center;background:#fff;color:#1A1A2E;border:3px solid #1A1A2E;font-weight:600;padding:12px;border-radius:var(--radius,4px);margin-bottom:24px;box-shadow:var(--shadow-sm,4px 4px 0 #1A1A2E);">ติดต่อทีมงาน</a>
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px;font-size:14.5px;font-weight:300;color:#3A3A52;">
+          <li style="display:flex;gap:9px;"><span style="color:var(--accent,#FF5A5F);font-weight:700;">✓</span> ทุกอย่างในแพ็กเกจทีมเต็มวง</li>
+          <li style="display:flex;gap:9px;"><span style="color:var(--accent,#FF5A5F);font-weight:700;">✓</span> สร้าง agent เฉพาะทางเพิ่มได้</li>
+          <li style="display:flex;gap:9px;"><span style="color:var(--accent,#FF5A5F);font-weight:700;">✓</span> ทีมช่วยเซ็ตอัพให้</li>
+          <li style="display:flex;gap:9px;"><span style="color:var(--accent,#FF5A5F);font-weight:700;">✓</span> ซัปพอร์ตแบบ priority</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section id="install" style="max-width:1180px;margin:0 auto;padding:20px 28px 80px;">
+    <div style="background:#1A1A2E;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:var(--shadow,6px 6px 0 #1A1A2E);padding:60px 40px;text-align:center;background-image:radial-gradient(rgba(255,255,255,0.05) 1.5px,transparent 1.5px);background-size:12px 12px;">
+      <div style="display:flex;justify-content:center;gap:6px;margin-bottom:26px;flex-wrap:wrap;">
+        <img src="assets/ceo.png" style="height:64px;filter:drop-shadow(3px 4px 0 rgba(0,0,0,0.4));" alt="">
+        <img src="assets/pm.png" style="height:74px;filter:drop-shadow(3px 4px 0 rgba(0,0,0,0.4));" alt="">
+        <img src="assets/designer.png" style="height:68px;filter:drop-shadow(3px 4px 0 rgba(0,0,0,0.4));" alt="">
+        <img src="assets/backend.png" style="height:74px;filter:drop-shadow(3px 4px 0 rgba(0,0,0,0.4));" alt="">
+        <img src="assets/frontend.png" style="height:74px;filter:drop-shadow(3px 4px 0 rgba(0,0,0,0.4));" alt="">
+      </div>
+      <h2 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:44px;line-height:1.3;color:#FFF8E7;margin:0 auto 18px;max-width:640px;">พร้อมให้ทีม AI เริ่มงานหรือยัง?</h2>
+      <p style="color:#C4C4D8;font-size:19px;font-weight:300;max-width:520px;margin:0 auto 32px;">ติดตั้งเป็นปลั๊กอินบน Claude ในคลิกเดียว แล้วให้ทีมลงมือทำงานให้คุณได้ทันที</p>
+      <a href="#top" style="display:inline-block;background:var(--accent,#FF5A5F);color:#fff;font-weight:700;font-size:18px;padding:16px 36px;border-radius:var(--radius,4px);border:3px solid #FFF8E7;box-shadow:5px 5px 0 rgba(255,248,231,0.3);">ติดตั้งทีม AI ของคุณ</a>
+      <p style="color:#8A8AA2;font-size:14px;font-weight:300;margin-top:18px;">เริ่มฟรี · ไม่ต้องใช้บัตรเครดิต · ยกเลิกได้ทุกเมื่อ</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="border-top:3px solid #1A1A2E;background:#FFF8E7;">
+    <div style="max-width:1180px;margin:0 auto;padding:32px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;">
+      <div style="display:flex;align-items:center;gap:11px;">
+        <span style="width:30px;height:30px;border-radius:var(--radius,4px);background:var(--accent,#FF5A5F);border:2px solid #1A1A2E;display:flex;align-items:center;justify-content:center;font-size:15px;">🤖</span>
+        <span style="font-family:'Pixelify Sans','Kanit',sans-serif;font-weight:700;font-size:18px;">AI Team</span>
+      </div>
+      <p style="color:#6A6A82;font-size:14px;font-weight:300;margin:0;">© 2026 AI Team · ปลั๊กอินทีมพัฒนาซอฟต์แวร์บน Claude</p>
+      <div style="display:flex;gap:22px;font-size:14px;">
+        <a href="#team" style="color:#1A1A2E;">ทีม</a>
+        <a href="#pricing" style="color:#1A1A2E;">ราคา</a>
+        <a href="#install" style="color:#1A1A2E;">ติดตั้ง</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AGENT DETAIL MODAL -->
+  <sc-if value="{{ modalOpen }}">
+    <div onClick="{{ closeModal }}" style="position:fixed;inset:0;z-index:100;background:rgba(26,26,46,0.55);display:flex;align-items:flex-start;justify-content:center;padding:40px 20px;overflow:auto;">
+      <div onClick="{{ stop }}" style="width:100%;max-width:900px;background:#FFF8E7;border:3px solid #1A1A2E;border-radius:var(--radius,4px);box-shadow:8px 8px 0 rgba(0,0,0,0.4);overflow:hidden;">
+
+        <!-- header -->
+        <div style="background:{{ agent.bg }};border-bottom:3px solid #1A1A2E;padding:24px 26px;display:flex;align-items:flex-start;gap:18px;">
+          <div style="flex:0 0 auto;width:88px;height:116px;background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;">
+            <img src="{{ agent.img }}" alt="{{ agent.name }}" style="height:106px;width:auto;">
+          </div>
+          <div style="flex:1;min-width:0;">
+            <h3 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:28px;font-weight:700;margin:0 0 3px;color:#1A1A2E;">{{ agent.name }}</h3>
+            <p style="font-weight:600;font-size:15px;margin:0 0 13px;color:#1A1A2E;">{{ agent.role }}</p>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+              <span style="font-family:'Pixelify Sans',monospace;background:#1A1A2E;color:#fff;font-size:13px;font-weight:700;padding:5px 11px;border-radius:var(--radius,4px);">เวอร์ชันปัจจุบัน · {{ agent.version }}</span>
+              <span style="background:#fff;border:2px solid #1A1A2E;color:#1A1A2E;font-size:12px;font-weight:500;padding:5px 11px;border-radius:var(--radius,4px);">{{ agent.released }}</span>
+            </div>
+          </div>
+          <button onClick="{{ closeModal }}" style="flex:0 0 auto;width:38px;height:38px;background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);font-size:16px;font-weight:700;cursor:pointer;box-shadow:3px 3px 0 #1A1A2E;line-height:1;color:#1A1A2E;font-family:inherit;">✕</button>
+        </div>
+
+        <!-- body -->
+        <div style="padding:26px;max-height:62vh;overflow:auto;">
+          <p style="font-size:16px;color:#3A3A52;font-weight:300;margin:0 0 28px;line-height:1.7;">{{ agent.intro }}</p>
+
+          <h4 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:#1A1A2E;margin:0 0 15px;display:flex;align-items:center;gap:8px;">⚙️ การทำงานโดยรวม</h4>
+          <div style="display:flex;flex-direction:column;gap:11px;margin-bottom:30px;">
+            <sc-for list="{{ agent.how }}" as="h" hint-placeholder-count="4">
+              <div style="display:flex;gap:12px;align-items:flex-start;">
+                <span style="flex:0 0 auto;font-family:'Pixelify Sans',monospace;width:28px;height:28px;background:#fff;border:2px solid #1A1A2E;border-radius:var(--radius,4px);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;color:#1A1A2E;">{{ h.n }}</span>
+                <p style="margin:0;padding-top:3px;font-size:15px;color:#3A3A52;font-weight:300;line-height:1.55;">{{ h.step }}</p>
+              </div>
+            </sc-for>
+          </div>
+
+          <h4 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:#1A1A2E;margin:0 0 15px;display:flex;align-items:center;gap:8px;">🧰 skill ที่มี</h4>
+          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:30px;">
+            <sc-for list="{{ agent.skills }}" as="s" hint-placeholder-count="4">
+              <div style="background:#fff;border:2px solid #1A1A2E;border-radius:var(--radius,4px);padding:13px 15px;box-shadow:3px 3px 0 rgba(26,26,46,0.12);">
+                <div style="font-weight:600;font-size:14.5px;color:#1A1A2E;margin-bottom:4px;">{{ s.t }}</div>
+                <div style="font-size:13px;color:#6A6A82;font-weight:300;line-height:1.5;">{{ s.d }}</div>
+              </div>
+            </sc-for>
+          </div>
+
+          <h4 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:#1A1A2E;margin:0 0 15px;display:flex;align-items:center;gap:8px;">🖼 ตัวอย่างผลงาน</h4>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:30px;">
+            <sc-for list="{{ agent.shots }}" as="sh" hint-placeholder-count="3">
+              <div style="aspect-ratio:4/3;background:#fff;border:3px solid #1A1A2E;border-radius:var(--radius,4px);overflow:hidden;position:relative;box-shadow:4px 4px 0 rgba(26,26,46,0.15);">
+                <image-slot id="{{ sh.id }}" shape="rect" placeholder="{{ sh.ph }}"></image-slot>
+              </div>
+            </sc-for>
+          </div>
+
+          <h4 style="font-family:'Pixelify Sans','Kanit',sans-serif;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:#1A1A2E;margin:0 0 15px;display:flex;align-items:center;gap:8px;">🕑 ประวัติเวอร์ชัน</h4>
+          <div style="border:2px solid #1A1A2E;border-radius:var(--radius,4px);overflow:hidden;">
+            <sc-for list="{{ agent.changelog }}" as="c" hint-placeholder-count="3">
+              <div style="display:flex;gap:14px;padding:12px 15px;border-bottom:2px solid #EDE4CE;background:{{ c.rowBg }};">
+                <span style="flex:0 0 auto;font-family:'Pixelify Sans',monospace;font-weight:700;font-size:13px;color:#1A1A2E;min-width:46px;">{{ c.v }}</span>
+                <span style="font-size:14px;color:#3A3A52;font-weight:300;line-height:1.5;">{{ c.d }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <!-- footer -->
+        <div style="border-top:3px solid #1A1A2E;background:#FFF8E7;padding:18px 26px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+          <p style="margin:0;font-size:13px;color:#6A6A82;font-weight:300;line-height:1.5;">ติดตั้งเวอร์ชัน {{ agent.version }} · อัปเดตอัตโนมัติเมื่อมีเวอร์ชันใหม่</p>
+          <a href="#install" onClick="{{ closeModal }}" style="background:var(--accent,#FF5A5F);color:#fff;font-weight:700;font-size:16px;padding:13px 28px;border-radius:var(--radius,4px);border:3px solid #1A1A2E;box-shadow:4px 4px 0 #1A1A2E;white-space:nowrap;">＋ ติดตั้ง {{ agent.name }}</a>
+        </div>
+
+      </div>
+    </div>
+  </sc-if>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;accent&quot;: { &quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#FF5A5F&quot;, &quot;options&quot;: [&quot;#FF5A5F&quot;, &quot;#4CC9F0&quot;, &quot;#06D6A0&quot;, &quot;#B57BFF&quot;, &quot;#FFD23F&quot;, &quot;#FF7BAC&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;ธีม Pixel&quot; },
+  &quot;accent2&quot;: { &quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#4CC9F0&quot;, &quot;options&quot;: [&quot;#4CC9F0&quot;, &quot;#FF7BAC&quot;, &quot;#06D6A0&quot;, &quot;#FFD23F&quot;, &quot;#B57BFF&quot;, &quot;#FF5A5F&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;ธีม Pixel&quot; },
+  &quot;bg&quot;: { &quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#FFF8E7&quot;, &quot;options&quot;: [&quot;#FFF8E7&quot;, &quot;#DFF6FF&quot;, &quot;#E7FFE9&quot;, &quot;#FFF0F6&quot;, &quot;#F3ECFF&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;ธีม Pixel&quot; },
+  &quot;hardShadows&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;ธีม Pixel&quot; },
+  &quot;cornerRadius&quot;: { &quot;editor&quot;: &quot;range&quot;, &quot;default&quot;: 4, &quot;min&quot;: 0, &quot;max&quot;: 16, &quot;step&quot;: 1, &quot;unit&quot;: &quot;px&quot;, &quot;tsType&quot;: &quot;number&quot;, &quot;section&quot;: &quot;ธีม Pixel&quot; }
+}">
+class Component extends DCLogic {
+  state = { activeTeam: 'software', openAgent: null };
+  componentDidMount() {
+    this._esc = (e) => { if (e.key === 'Escape') this.setState({ openAgent: null }); };
+    window.addEventListener('keydown', this._esc);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('keydown', this._esc);
+  }
+  renderVals() {
+    const p = this.props;
+    const accent = p.accent ?? '#FF5A5F';
+    const accent2 = p.accent2 ?? '#4CC9F0';
+    const bg = p.bg ?? '#FFF8E7';
+    const hard = p.hardShadows ?? true;
+    const radius = (p.cornerRadius ?? 4) + 'px';
+    const themeVars = {
+      '--accent': accent,
+      '--accent-2': accent2,
+      '--bg': bg,
+      '--radius': radius,
+      '--shadow': hard ? '6px 6px 0 #1A1A2E' : '0 12px 28px rgba(26,26,46,0.20)',
+      '--shadow-sm': hard ? '4px 4px 0 #1A1A2E' : '0 6px 16px rgba(26,26,46,0.18)',
+    };
+    const t = this.state.activeTeam;
+    const heroTeam = [
+      { name:'อะตอม', img:'assets/ceo.png', h:215, caption:'อะตอม · หัวหน้าทีม' },
+      { name:'แพร', img:'assets/pm.png', h:215, caption:'แพร · โปรเจกต์เมเนเจอร์' },
+      { name:'มิ้นท์', img:'assets/designer.png', h:215, caption:'มิ้นท์ · ดีไซเนอร์' },
+      { name:'แบงค์', img:'assets/backend.png', h:215, caption:'แบงค์ · แบ็กเอนด์' },
+      { name:'เฟรม', img:'assets/frontend.png', h:215, caption:'เฟรม · ฟรอนต์เอนด์' },
+      { name:'พราว', img:'assets/brand.png', h:215, caption:'พราว · Personal Brand' },
+      { name:'แฟรงค์', img:'assets/content.png', h:215, caption:'แฟรงค์ · Content Creator' },
+      { name:'พิกซ์', img:'assets/web.png', h:215, caption:'พิกซ์ · Web Design' },
+    ].map(m => ({
+      name: m.name, caption: m.caption,
+      isImg: !m.slot, isSlot: !!m.slot,
+      img: m.img || '', h: m.h || 0,
+      bg: m.bg || '', ph: m.ph || '', slotId: m.slotId || '',
+      avatarImg: m.slot ? null : React.createElement('img', {
+        src: m.img, alt: m.name,
+        style: { height: (m.h || 0) + 'px', width: 'auto', filter: 'drop-shadow(4px 6px 0 rgba(26,26,46,0.25))' },
+      }),
+    }));
+    const set = (name) => () => this.setState({ activeTeam: name });
+    const leaderboard = [
+      { name:'เฟรม', role:'ฟรอนต์เอนด์', hires:'3,120', bar:100, trend:'+14%', img:'assets/frontend.png', avatarBg:'#B57BFF' },
+      { name:'แบงค์', role:'แบ็กเอนด์', hires:'2,870', bar:92, trend:'+9%', img:'assets/backend.png', avatarBg:'#06D6A0' },
+      { name:'มิ้นท์', role:'โปรดักต์ดีไซเนอร์', hires:'2,440', bar:78, trend:'+6%', img:'assets/designer.png', avatarBg:'#FF7BAC' },
+      { name:'อะตอม', role:'หัวหน้าทีม', hires:'1,980', bar:64, trend:'+4%', img:'assets/ceo.png', avatarBg:'#FFD23F' },
+      { name:'แพร', role:'โปรเจกต์เมเนเจอร์', hires:'1,610', bar:52, trend:'+3%', img:'assets/pm.png', avatarBg:'#4CC9F0' },
+      { name:'แฟรงค์', role:'Content Creator', hires:'1,240', bar:40, trend:'+21%', img:'assets/content.png', avatarBg:'#FF7BAC' },
+      { name:'พิกซ์', role:'Web Design', hires:'980', bar:31, trend:'+18%', img:'assets/web.png', avatarBg:'#06D6A0' },
+      { name:'พราว', role:'Personal Brand', hires:'720', bar:23, trend:'+27%', img:'assets/brand.png', avatarBg:'#B57BFF' },
+    ].map((r, i) => {
+      const rank = i + 1;
+      const medal = rank === 1 ? '🥇' : rank === 2 ? '🥈' : rank === 3 ? '🥉' : null;
+      return {
+        name: r.name, role: r.role, hires: r.hires, bar: r.bar, trend: r.trend,
+        rankLabel: medal || ('#' + rank),
+        rankSize: medal ? '22px' : '17px',
+        rowBg: rank === 1 ? '#FFD23F' : '#fff',
+        barColor: rank <= 3 ? '#FF5A5F' : '#4CC9F0',
+        isImg: !!r.img, isSlot: !!r.slotId,
+        img: r.img || '', slotId: r.slotId || '', avatarBg: r.avatarBg || '#fff',
+        avatarImg: r.img ? React.createElement('img', {
+          src: r.img, alt: r.name,
+          style: { width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top' },
+        }) : null,
+      };
+    });
+    const base = {
+      padding: '11px 20px', borderRadius: 'var(--radius,4px)', fontWeight: 600,
+      fontSize: '15px', cursor: 'pointer', fontFamily: 'inherit',
+      border: '3px solid #1A1A2E', whiteSpace: 'nowrap', transition: 'transform .1s ease',
+    };
+    const tab = (name) => ({
+      ...base,
+      background: t === name ? accent : '#fff',
+      color: t === name ? '#fff' : '#1A1A2E',
+      boxShadow: t === name ? '4px 4px 0 #1A1A2E' : 'none',
+      transform: t === name ? 'translate(-1px,-1px)' : 'none',
+    });
+    const AGENTS = {
+      atom: {
+        name:'อะตอม', role:'หัวหน้าทีม / Orchestrator', img:'assets/ceo.png', bg:'#FFD23F',
+        version:'v3.1', released:'อัปเดตล่าสุด 2 ก.ค. 2026',
+        intro:'หัวหน้าทีมที่รับโจทย์จากคุณ แตกเป็นแผนงาน แล้วสั่งการทีมที่เหลือให้ลงมือ พร้อมสรุปความคืบหน้าให้ฟังทุกขั้นตอน เหมือนมี lead จริงคอยดูภาพรวมให้',
+        how:[
+          'รับโจทย์และถามกลับจนเข้าใจเป้าหมายจริง',
+          'แตกงานใหญ่เป็นแผนเป็นขั้นตอนที่ทำได้จริง',
+          'มอบหมายงานให้ agent ที่เหมาะสมและคุมคิวงาน',
+          'รวบรวมผลลัพธ์ ตรวจคุณภาพ แล้วสรุปให้คุณอนุมัติ',
+        ],
+        skills:[
+          {t:'วางแผนงาน', d:'แตกโจทย์ใหญ่เป็น task ย่อยพร้อมลำดับความสำคัญ'},
+          {t:'สั่งการทีม', d:'จ่ายงานให้ agent ที่เหมาะสมและติดตามสถานะ'},
+          {t:'สรุปผลลัพธ์', d:'รายงานความคืบหน้าเป็นภาษาคนเข้าใจง่าย'},
+          {t:'ตัดสินใจ', d:'เลือกทางที่คุ้มที่สุดเมื่อเจอทางแยก'},
+        ],
+        changelog:[
+          {v:'v3.1', d:'ปรับการวางแผนให้ละเอียดขึ้น รองรับหลายโปรเจกต์พร้อมกัน'},
+          {v:'v3.0', d:'เพิ่มการสรุปความคืบหน้าแบบเรียลไทม์'},
+          {v:'v2.6', d:'เชื่อมกับทุก agent ในทีมได้ในคำสั่งเดียว'},
+        ],
+        shots:[
+          {id:'detail-atom-1', ph:'ลาก roadmap มาวาง'},
+          {id:'detail-atom-2', ph:'ลาก task board มาวาง'},
+          {id:'detail-atom-3', ph:'ลากรายงานสรุปมาวาง'},
+        ],
+      },
+      prae: {
+        name:'แพร', role:'โปรเจกต์เมเนเจอร์', img:'assets/pm.png', bg:'#4CC9F0',
+        version:'v2.4', released:'อัปเดตล่าสุด 28 มิ.ย. 2026',
+        intro:'โปรเจกต์เมเนเจอร์ที่วางไทม์ไลน์ จัดลำดับงาน เขียน spec ให้ชัด แล้วคอยติดตามให้ทุกอย่างเดินตามแผน',
+        how:[
+          'เก็บ requirement แล้วเปลี่ยนเป็น spec/PRD ที่อ่านเข้าใจ',
+          'วางไทม์ไลน์และ milestone ที่เป็นจริง',
+          'จัดลำดับงานตามผลกระทบและความเร่งด่วน',
+          'ติดตามความคืบหน้าและเตือนเมื่อมีความเสี่ยง',
+        ],
+        skills:[
+          {t:'ไทม์ไลน์', d:'วางแผนเวลาและ milestone ให้ทั้งทีมเห็นตรงกัน'},
+          {t:'เขียน spec / PRD', d:'เปลี่ยนไอเดียเป็นเอกสารที่ทีมโค้ดทำต่อได้ทันที'},
+          {t:'จัดลำดับงาน', d:'เลือกทำสิ่งที่สำคัญที่สุดก่อนเสมอ'},
+          {t:'ติดตามความเสี่ยง', d:'เห็นปัญหาก่อนที่มันจะบานปลาย'},
+        ],
+        changelog:[
+          {v:'v2.4', d:'เพิ่มมุมมอง timeline และแจ้งเตือนงานเลยกำหนด'},
+          {v:'v2.2', d:'สร้าง PRD จากบทสนทนาได้อัตโนมัติ'},
+          {v:'v2.0', d:'รองรับการจัดลำดับงานแบบ priority matrix'},
+        ],
+        shots:[
+          {id:'detail-prae-1', ph:'ลากเอกสาร PRD มาวาง'},
+          {id:'detail-prae-2', ph:'ลาก timeline มาวาง'},
+          {id:'detail-prae-3', ph:'ลาก task list มาวาง'},
+        ],
+      },
+      mint: {
+        name:'มิ้นท์', role:'โปรดักต์ดีไซเนอร์', img:'assets/designer.png', bg:'#FF7BAC',
+        version:'v2.8', released:'อัปเดตล่าสุด 5 ก.ค. 2026',
+        intro:'ออกแบบ UI/UX ทำ flow และ prototype ให้หน้าตาสวยและใช้งานง่าย ก่อนส่งต่อให้ทีมโค้ด',
+        how:[
+          'เข้าใจผู้ใช้และโจทย์ก่อนลงมือออกแบบ',
+          'ร่าง flow และ wireframe ให้เห็นภาพรวม',
+          'ออกแบบ UI ตาม design system ให้สม่ำเสมอ',
+          'ทำ prototype ที่กดลองได้จริงก่อนส่งต่อ',
+        ],
+        skills:[
+          {t:'UI / UX', d:'ออกแบบหน้าจอให้สวยและใช้งานลื่น'},
+          {t:'Wireframe', d:'ร่างโครงหน้าเพื่อทดสอบไอเดียเร็วๆ'},
+          {t:'Prototype', d:'ทำต้นแบบกดได้จริงเพื่อทดสอบ flow'},
+          {t:'Design system', d:'วางระบบสี ฟอนต์ และ component ให้ทั้งทีมใช้ร่วมกัน'},
+        ],
+        changelog:[
+          {v:'v2.8', d:'สร้าง prototype แบบ interactive ได้จากคำสั่งเดียว'},
+          {v:'v2.5', d:'เพิ่มไลบรารี component สำเร็จรูป'},
+          {v:'v2.2', d:'รองรับการทำ design system อัตโนมัติ'},
+        ],
+        shots:[
+          {id:'detail-mint-1', ph:'ลากหน้า Landing มาวาง'},
+          {id:'detail-mint-2', ph:'ลาก design system มาวาง'},
+          {id:'detail-mint-3', ph:'ลาก prototype flow มาวาง'},
+        ],
+      },
+      bank: {
+        name:'แบงค์', role:'แบ็กเอนด์เอนจิเนียร์', img:'assets/backend.png', bg:'#06D6A0',
+        version:'v3.0', released:'อัปเดตล่าสุด 1 ก.ค. 2026',
+        intro:'สร้าง API ออกแบบฐานข้อมูล ทำระบบ auth และเชื่อมต่อ service ต่างๆ ให้หลังบ้านแน่นหนา',
+        how:[
+          'ออกแบบโครงสร้างข้อมูลและ API ให้รองรับการโต',
+          'เขียน endpoint พร้อมทดสอบและเอกสารประกอบ',
+          'วางระบบ auth และความปลอดภัยให้รัดกุม',
+          'deploy ขึ้น production และดูแลให้เสถียร',
+        ],
+        skills:[
+          {t:'API', d:'ออกแบบและสร้าง REST/GraphQL ที่ใช้งานได้จริง'},
+          {t:'ฐานข้อมูล', d:'ออกแบบ schema และ query ให้เร็วและถูกต้อง'},
+          {t:'Auth & Security', d:'ระบบล็อกอินและสิทธิ์ที่ปลอดภัย'},
+          {t:'Deploy', d:'นำระบบขึ้นใช้งานจริงและดูแลต่อเนื่อง'},
+        ],
+        changelog:[
+          {v:'v3.0', d:'รองรับ GraphQL และ auto-generate เอกสาร API'},
+          {v:'v2.7', d:'เพิ่มเทมเพลตระบบ auth สำเร็จรูป'},
+          {v:'v2.4', d:'เชื่อมต่อ third-party service ได้หลากหลายขึ้น'},
+        ],
+        shots:[
+          {id:'detail-bank-1', ph:'ลากเอกสาร API มาวาง'},
+          {id:'detail-bank-2', ph:'ลาก database schema มาวาง'},
+          {id:'detail-bank-3', ph:'ลากหน้าจอ deploy มาวาง'},
+        ],
+      },
+      frame: {
+        name:'เฟรม', role:'ฟรอนต์เอนด์เอนจิเนียร์', img:'assets/frontend.png', bg:'#B57BFF',
+        version:'v3.2', released:'อัปเดตล่าสุด 8 ก.ค. 2026',
+        intro:'เปลี่ยนดีไซน์เป็นหน้าเว็บจริง responsive ทุกจอ เชื่อม API และใส่ลูกเล่น animation ให้ลื่นไหล',
+        how:[
+          'แปลงดีไซน์เป็น component ที่นำกลับมาใช้ซ้ำได้',
+          'ทำให้ responsive สวยตั้งแต่มือถือถึงจอใหญ่',
+          'เชื่อม API ให้ข้อมูลไหลลื่นแบบเรียลไทม์',
+          'ใส่ animation และปรับความเร็วให้ใช้งานสนุก',
+        ],
+        skills:[
+          {t:'React / เว็บ', d:'สร้างหน้าเว็บด้วย component ที่เป็นระเบียบ'},
+          {t:'Responsive', d:'จัดหน้าให้สวยทุกขนาดหน้าจอ'},
+          {t:'เชื่อม API', d:'ดึงและส่งข้อมูลกับหลังบ้านได้ครบ'},
+          {t:'Animation', d:'ใส่ลูกเล่นเคลื่อนไหวให้ลื่นไหล'},
+        ],
+        changelog:[
+          {v:'v3.2', d:'ปรับ performance และรองรับ animation ที่ซับซ้อนขึ้น'},
+          {v:'v3.0', d:'สร้าง component จากดีไซน์ได้อัตโนมัติ'},
+          {v:'v2.6', d:'เพิ่มการเชื่อม API แบบเรียลไทม์'},
+        ],
+        shots:[
+          {id:'detail-frame-1', ph:'ลากหน้าเว็บมาวาง'},
+          {id:'detail-frame-2', ph:'ลากหน้าจอมือถือมาวาง'},
+          {id:'detail-frame-3', ph:'ลาก component มาวาง'},
+        ],
+      },
+      proud: {
+        name:'พราว', role:'Personal Brand Consultant', img:'assets/brand.png', bg:'#B57BFF',
+        version:'v1.5', released:'อัปเดตล่าสุด 20 มิ.ย. 2026',
+        intro:'วางกลยุทธ์ภาพลักษณ์ส่วนตัว ปั้นโปรไฟล์ให้โดดเด่น จัดโทนเสียงและคอนเทนต์ให้แบรนด์คุณน่าจดจำ',
+        how:[
+          'วิเคราะห์จุดแข็งและกลุ่มเป้าหมายของคุณ',
+          'วางกลยุทธ์และตำแหน่งของแบรนด์ให้ชัด',
+          'ออกแบบโทนเสียงและภาพลักษณ์ให้สม่ำเสมอ',
+          'วางแผนคอนเทนต์ให้แบรนด์เติบโตต่อเนื่อง',
+        ],
+        skills:[
+          {t:'กลยุทธ์แบรนด์', d:'วางตำแหน่งและจุดต่างให้แบรนด์คุณ'},
+          {t:'ปั้นโปรไฟล์', d:'จัดโปรไฟล์ทุกแพลตฟอร์มให้ดูโปร'},
+          {t:'วางโทนเสียง', d:'กำหนดสไตล์การสื่อสารให้เป็นตัวคุณ'},
+          {t:'คอนเทนต์แพลน', d:'วางปฏิทินคอนเทนต์ที่ทำตามได้จริง'},
+        ],
+        changelog:[
+          {v:'v1.5', d:'เพิ่มการวางแผนคอนเทนต์รายเดือน'},
+          {v:'v1.3', d:'สร้าง brand guideline สรุปให้อ่านง่าย'},
+          {v:'v1.0', d:'เปิดตัวระบบวิเคราะห์ personal brand'},
+        ],
+        shots:[
+          {id:'detail-proud-1', ph:'ลาก brand board มาวาง'},
+          {id:'detail-proud-2', ph:'ลากโปรไฟล์มาวาง'},
+          {id:'detail-proud-3', ph:'ลาก content plan มาวาง'},
+        ],
+      },
+      frank: {
+        name:'แฟรงค์', role:'Content Creator', img:'assets/content.png', bg:'#FF7BAC',
+        version:'v1.8', released:'อัปเดตล่าสุด 25 มิ.ย. 2026',
+        intro:'คิดไอเดีย เขียนสคริปต์ ถ่ายทำและตัดต่อคอนเทนต์ ทั้งวิดีโอสั้นและโพสต์โซเชียลให้ปังทุกแพลตฟอร์ม',
+        how:[
+          'คิดไอเดียคอนเทนต์จากเทรนด์และกลุ่มเป้าหมาย',
+          'เขียนสคริปต์และ hook ที่ดึงคนดูตั้งแต่วินาทีแรก',
+          'จัดองค์ประกอบภาพและวางแผนการตัดต่อ',
+          'ปรับให้เข้ากับแต่ละแพลตฟอร์มโซเชียล',
+        ],
+        skills:[
+          {t:'เขียนสคริปต์', d:'สคริปต์ที่มี hook และเล่าเรื่องลื่น'},
+          {t:'วิดีโอสั้น', d:'วางคอนเทนต์ Reels/TikTok ให้ปัง'},
+          {t:'โซเชียล', d:'ปรับโพสต์ให้เหมาะทุกแพลตฟอร์ม'},
+          {t:'คิดไอเดีย', d:'หามุมใหม่ๆ จากเทรนด์ปัจจุบัน'},
+        ],
+        changelog:[
+          {v:'v1.8', d:'เพิ่มการปรับคอนเทนต์ให้เข้ากับแต่ละแพลตฟอร์ม'},
+          {v:'v1.5', d:'สร้าง hook และ caption อัตโนมัติ'},
+          {v:'v1.2', d:'รองรับการวางสตอรีบอร์ดวิดีโอสั้น'},
+        ],
+        shots:[
+          {id:'detail-frank-1', ph:'ลากสคริปต์มาวาง'},
+          {id:'detail-frank-2', ph:'ลากวิดีโอมาวาง'},
+          {id:'detail-frank-3', ph:'ลากฟีดโซเชียลมาวาง'},
+        ],
+      },
+      pix: {
+        name:'พิกซ์', role:'Web Designer', img:'assets/web.png', bg:'#06D6A0',
+        version:'v2.1', released:'อัปเดตล่าสุด 30 มิ.ย. 2026',
+        intro:'ออกแบบเว็บไซต์ครบจบในที่เดียว ตั้งแต่ layout สไตล์ ไปจนถึงงาน responsive สวยลงตัวทุกหน้าจอ',
+        how:[
+          'เข้าใจเป้าหมายเว็บและกลุ่มผู้ใช้',
+          'วาง layout และลำดับการเล่าเรื่องบนหน้า',
+          'จัดสไตล์ สี และฟอนต์ให้เป็นเอกลักษณ์',
+          'ปรับ responsive ให้สวยครบทุกอุปกรณ์',
+        ],
+        skills:[
+          {t:'เว็บดีไซน์', d:'ออกแบบหน้าเว็บที่สวยและสื่อสารชัด'},
+          {t:'Layout', d:'จัดวางองค์ประกอบให้อ่านง่ายเป็นระบบ'},
+          {t:'Responsive', d:'ปรับหน้าให้ลงตัวทุกขนาดจอ'},
+          {t:'สไตล์กราฟิก', d:'วางโทนสีและภาพให้เข้ากับแบรนด์'},
+        ],
+        changelog:[
+          {v:'v2.1', d:'เพิ่มเทมเพลต layout สำเร็จรูปหลายสไตล์'},
+          {v:'v1.9', d:'ปรับงาน responsive ให้ละเอียดขึ้น'},
+          {v:'v1.6', d:'รองรับการวางสไตล์กราฟิกจากแบรนด์'},
+        ],
+        shots:[
+          {id:'detail-pix-1', ph:'ลากเว็บ desktop มาวาง'},
+          {id:'detail-pix-2', ph:'ลากเว็บมือถือมาวาง'},
+          {id:'detail-pix-3', ph:'ลาก style guide มาวาง'},
+        ],
+      },
+    };
+    const openDetail = (e) => this.setState({ openAgent: e.currentTarget.dataset.agent });
+    const closeModal = () => this.setState({ openAgent: null });
+    const stop = (e) => e.stopPropagation();
+    const cur = this.state.openAgent;
+    const rawA = AGENTS[cur];
+    const agent = rawA ? {
+      name: rawA.name, role: rawA.role, img: rawA.img, bg: rawA.bg,
+      version: rawA.version, released: rawA.released, intro: rawA.intro,
+      how: rawA.how.map((step, i) => ({ n: i + 1, step })),
+      skills: rawA.skills,
+      shots: rawA.shots,
+      changelog: rawA.changelog.map((c, i) => ({ v: c.v, d: c.d, rowBg: i === 0 ? '#FFF3C4' : '#fff' })),
+    } : {};
+
+    return {
+      themeVars,
+      heroTeam,
+      leaderboard,
+      modalOpen: !!rawA,
+      agent,
+      openDetail,
+      closeModal,
+      stop,
+      isSoftware: t === 'software',
+      isContent: t === 'content',
+      isSales: t === 'sales',
+      isMarketing: t === 'marketing',
+      setSoftware: set('software'),
+      setContent: set('content'),
+      setSales: set('sales'),
+      setMarketing: set('marketing'),
+      tabSoftware: tab('software'),
+      tabContent: tab('content'),
+      tabSales: tab('sales'),
+      tabMarketing: tab('marketing'),
+    };
+  }
+}
+</script>
+<script>
+(async () => {
+  if (!document.title || !document.title.trim()) document.title = "AI Team";
+  // rAF raced with a short timeout: inside a cross-origin iframe (PrintMode),
+  // rAF can be throttled or paused even while the tab is focused, which would
+  // hang the scroll loop and never reach print(). Same pattern as
+  // buildExportSettleScript (export/shared.ts).
+  var raf = function () {
+    return Promise.race([
+      new Promise(function (r) { requestAnimationFrame(r); }),
+      new Promise(function (r) { setTimeout(r, 50); }),
+    ]);
+  };
+  var t0 = performance.now();
+  var mark = function (phase) {
+    var ms = Math.round(performance.now() - t0);
+    console.info('[autoprint]', phase, ms + 'ms');
+    try { parent.postMessage({ __omelette_autoprint: { phase: phase, ms: ms } }, '*'); } catch (e) {}
+  };
+  mark('start');
+  // Prepend so page-supplied @page / break rules (deck-stage's margin:0,
+  // author CSS) keep source-order precedence over the baseline.
+  const baseCss = document.createElement('style');
+  baseCss.textContent = "@media print {\n  figure, table { break-inside: avoid; }\n  *, *::before, *::after {\n    print-color-adjust: exact; -webkit-print-color-adjust: exact;\n    backdrop-filter: none !important; -webkit-backdrop-filter: none !important;\n    animation-delay: -99s !important; animation-duration: .001s !important;\n    animation-iteration-count: 1 !important; animation-fill-mode: both !important;\n    animation-play-state: running !important; transition-duration: 0s !important;\n  }\n}";
+  document.head.prepend(baseCss);
+  if (document.readyState === 'loading') {
+    await new Promise((r) => document.addEventListener('DOMContentLoaded', r, { once: true }));
+  }
+  let ds = document.querySelector('deck-stage');
+  // whenDefined never resolves when nothing registers the element, so only
+  // await it when a <deck-stage> tag exists (and race a timeout regardless).
+  if (ds && !customElements.get('deck-stage')) {
+    try {
+      await Promise.race([
+        customElements.whenDefined('deck-stage'),
+        new Promise((r) => setTimeout(r, 3000)),
+      ]);
+    } catch (e) {}
+    ds = document.querySelector('deck-stage');
+  }
+  // dc-runtime assigns window.DCLogic at init and mounts into #dc-root on
+  // DOMContentLoaded; settle on that subtree so React has rendered before
+  // print(). Non-DC pages fall through to weighing body.
+  const isDc = !ds && 'DCLogic' in window;
+  const settleRoot = ds || (isDc ? document.getElementById('dc-root') : null) || document.body;
+  if (settleRoot) {
+    // Weigh only content children — skip script/style/template so inline
+    // Babel/CSS doesn't register as stable "content" before the framework
+    // has mounted anything.
+    const MEDIA = 'img,svg,canvas,video,picture,iframe,embed,object';
+    const weigh = () => {
+      let text = 0, media = 0;
+      for (const c of settleRoot.children) {
+        const t = c.tagName;
+        if (t === 'SCRIPT' || t === 'STYLE' || t === 'TEMPLATE') continue;
+        text += (c.textContent || '').trim().length;
+        media += c.querySelectorAll(MEDIA).length + (c.matches(MEDIA) ? 1 : 0);
+      }
+      return text + media * 100;
+    };
+    // "Non-zero and stable" alone is not sufficient to mean rendered: generic
+    // body can carry a static shell while async main content is pending, and
+    // #dc-root can carry the root DC's static text while child refs are still
+    // .sc-placeholder boxes. Gate generic on readyState 'complete', and never
+    // accept stability while a dc-runtime placeholder is present.
+    const isGeneric = settleRoot === document.body;
+    // A placeholder whose fetch failed (.sc-placeholder-error inside) keeps
+    // .sc-placeholder forever — don't wait on it. JS loop, not :has(), so an
+    // engine without :has() support can't throw out of the while and skip
+    // print() entirely.
+    var pendingPlaceholders = function () {
+      var all = settleRoot.querySelectorAll('.sc-placeholder'), n = 0;
+      for (var i = 0; i < all.length; i++)
+        if (!all[i].querySelector('.sc-placeholder-error')) n++;
+      return n;
+    };
+    const deadline = Date.now() + 15000;
+    let last = -1, stable = 0;
+    while (Date.now() < deadline) {
+      const n = weigh();
+      const ready =
+        (!isGeneric || document.readyState === 'complete') &&
+        pendingPlaceholders() === 0;
+      if (n > 0 && n === last && ready) { if (++stable >= 2) break; } else { stable = 0; }
+      last = n;
+      await new Promise((r) => setTimeout(r, 250));
+    }
+  }
+  mark('settle-done' + (settleRoot ? ' (errs=' + settleRoot.querySelectorAll('.sc-placeholder-error').length + ' pending=' + pendingPlaceholders() + ')' : ''));
+  // Project support.js may predate runtime default-seeding; push via bridge.
+  if (isDc && window.__dcSetProps && window.__dcRootName) {
+    try {
+      const dpEl = document.querySelector('script[data-dc-script]');
+      const meta = JSON.parse((dpEl && dpEl.getAttribute('data-props')) || '{}');
+      const bag = {};
+      for (const k in meta)
+        if (k[0] !== '$' && meta[k] && meta[k].default !== undefined)
+          bag[k] = meta[k].default;
+      if (Object.keys(bag).length) {
+        window.__dcSetProps(window.__dcRootName(), bag);
+        await new Promise((r) => setTimeout(r, 50));
+      }
+    } catch (e) {}
+  }
+  // Reveal content gated on scroll or visibility before printing. Lazy <img>,
+  // IntersectionObserver fade-ins, and collapsed <details> don't render while
+  // off-screen, so a long page would print with them blank or closed. Open
+  // every <details>, force native-lazy images eager, and scroll the document
+  // through its full height to trip lazy-load + IO; then wait (bounded) for the
+  // newly-triggered images. Inert for deck-stage (slides aren't scroll-gated).
+  try {
+    for (const d of document.querySelectorAll('details')) d.open = true;
+    for (const img of document.querySelectorAll('img[loading="lazy"]'))
+      img.loading = 'eager';
+    const scroller = document.scrollingElement || document.documentElement;
+    const full = Math.max(scroller.scrollHeight, document.body.scrollHeight);
+    const step = window.innerHeight || 800;
+    var scrollDeadline = Date.now() + 4000;
+    for (let y = 0; y <= full && Date.now() < scrollDeadline; y += step) {
+      window.scrollTo(0, y);
+      await raf();
+    }
+    window.scrollTo(0, 0);
+    await Promise.race([
+      Promise.all(
+        [...document.images].map((img) =>
+          img.complete
+            ? null
+            : new Promise((res) => {
+                img.addEventListener('load', res, { once: true });
+                img.addEventListener('error', res, { once: true });
+              })
+        )
+      ),
+      new Promise((r) => setTimeout(r, 4000)),
+    ]);
+  } catch (e) {}
+  mark('scroll-done');
+  try { await Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 3000))]); } catch (e) {}
+  mark('fonts-done');
+  // Jump every animation to its end state so print() never captures a slide
+  // mid-entrance. Ordering matters: the 0s-transition style must be live
+  // BEFORE data-deck-active is set so attribute-keyed transitions don't
+  // start a (now-0s) run from the pre-active base.
+  const st = document.createElement('style');
+  st.textContent = '*,*::before,*::after{animation-delay:-99s !important;animation-duration:.001s !important;animation-iteration-count:1 !important;animation-fill-mode:both !important;animation-play-state:running !important;transition-duration:0s !important}';
+  document.head.appendChild(st);
+  for (const d of document.querySelectorAll('deck-stage')) {
+    for (const c of d.children) {
+      const t = c.tagName;
+      if (t === 'SCRIPT' || t === 'STYLE' || t === 'TEMPLATE') continue;
+      c.setAttribute('data-deck-active', '');
+    }
+  }
+  // Re-append deck-stage's @page last so no author @page can add a margin and
+  // spill each full-bleed slide onto two sheets. Backstop for old copies.
+  if (ds) {
+    let pg = document.getElementById('deck-stage-print-page');
+    if (!pg) {
+      pg = document.createElement('style');
+      pg.textContent = '@page{size:' + (+ds.getAttribute('width') || 1920) +
+        'px ' + (+ds.getAttribute('height') || 1080) + 'px;margin:0}';
+    }
+    document.body.appendChild(pg);
+  }
+  try {
+    const sweep = () => {
+      for (const a of document.getAnimations()) {
+        try { a.finish(); } catch (e) {
+          try { a.currentTime = (a.effect && a.effect.getComputedTiming().duration) || 0; a.pause(); } catch (e2) {}
+        }
+      }
+    };
+    sweep();
+    await raf();
+    sweep();
+    await raf();
+  } catch (e) {}
+  // A document that owns its print CSS (the doc-page starter injects the
+  // meta at runtime; hand-rolled print designs author it) gets no automatic
+  // page geometry and keeps its forced breaks: strip the injected default
+  // @page — write time cannot see a runtime-injected meta — skip the frame
+  // override below, and skip the fakepage-flattening further down. What
+  // still applies: the print baseline and break-hygiene defaults (no @page
+  // in either; low specificity, so the document's own print CSS wins) and
+  // the break-inside relaxation on >page elements (avoid on those cannot
+  // be honored whoever authored it).
+  var ownsPrint = !!document.querySelector('meta[name="omelette-owns-print" i]');
+  if (ownsPrint) {
+    var dst = document.querySelector('style[data-omelette-print-defaults]');
+    if (dst && dst.textContent) {
+      dst.textContent = dst.textContent.replace(/@page\b[^{}]*\{[^}]*\}/, '');
+    }
+  }
+  // Size the PDF page to the rendered design unless the file opted into
+  // standard paper via @page{size:letter|A4|…} or declared print ownership
+  // via the meta above. Decks own their own @page.
+  // Wrappers (body, …) lose padding+margin so the frame sits at (0,0); the
+  // frame itself loses only margin — its padding is INSIDE the measured
+  // rect and must stay, or content shifts and leaves a gap at bottom/right.
+  var __m = null;
+  try { __m = (() => {
+  var STAMP = true;
+  var docEl = document.documentElement;
+  var doc = { width: docEl.scrollWidth, height: docEl.scrollHeight };
+  // Name-presence check, case-insensitive — the same contract as the
+  // instant-PDF path's runtime check in deck-stage-export.ts. The name is
+  // a string literal here because that file interpolates this script into
+  // its print script, so importing a shared constant from it would be a
+  // cycle; measure.test.ts pins the literal so the two cannot drift apart
+  // silently.
+  var ownsPrint = !!document.querySelector('meta[name="omelette-owns-print" i]');
+
+  var ds = document.querySelector('deck-stage');
+  if (ds) {
+    var dw = Number(ds.getAttribute('width')) || 1920;
+    var dh = Number(ds.getAttribute('height')) || 1080;
+    var n = typeof ds.length === 'number' ? ds.length : ds.children.length;
+    var idx = typeof ds.index === 'number' ? ds.index : 0;
+    var frames = [];
+    for (var i = 0; i < n; i++) frames.push({ left: 0, top: 0, width: dw, height: dh });
+    return { kind: 'deck', source: 'declared', doc: doc, frames: frames,
+      authored: frames.map(function(){return{width:true,height:true}}),
+      deck: { width: dw, height: dh, slideCount: n, index: idx },
+      signals: { paperPage: false, pxPage: false, ownsPrint: ownsPrint } };
+  }
+
+  // Declared kind: a doc-page tag names the kind outright, so no signal
+  // heuristics run (like the deck branch above, signals report false —
+  // they describe inferred classifications only). The tag alone is not
+  // trusted: the element must have upgraded (shadowRoot present), so a
+  // leftover tag whose script was deleted falls through to the heuristics
+  // that handle plain markup.
+  var stageSx = window.scrollX || 0, stageSy = window.scrollY || 0;
+  var dp = document.querySelector('doc-page');
+  if (dp && dp.shadowRoot) {
+    // Crop to the sheet, not the host — the desk around it is screen-only
+    // chrome that must not land in PNG exports.
+    var sheet = dp.shadowRoot.querySelector('.sheet');
+    var sr = (sheet || dp).getBoundingClientRect();
+    return { kind: 'paper-doc', source: 'declared', doc: doc,
+      frames: [{ left: sr.left + stageSx, top: sr.top + stageSy,
+        width: sr.width, height: sr.height }],
+      authored: [{ width: false, height: false }],
+      signals: { paperPage: false, pxPage: false, ownsPrint: ownsPrint } };
+  }
+  var paperPage = false, pxPage = false;
+  var eachRule = function (fn) {
+    for (var s = 0; s < document.styleSheets.length; s++) {
+      var rs; try { rs = document.styleSheets[s].cssRules; } catch (e) { continue; }
+      for (var r = 0; r < rs.length; r++) {
+        fn(rs[r]);
+        if (rs[r].cssRules) for (var n = 0; n < rs[r].cssRules.length; n++) fn(rs[r].cssRules[n]);
+      }
+    }
+  };
+  eachRule(function (r) {
+    if (r.type !== 6) return;
+    var m = /\bsize\s*:\s*([^;}]+)/i.exec(r.cssText || '');
+    if (!m) return;
+    if (/\b(letter|a[3-5]|legal|ledger)\b/i.test(m[1])) paperPage = true;
+    if (/\d+(?:\.\d+)?px\b/i.test(m[1])) pxPage = true;
+  });
+  var signals = { paperPage: paperPage, pxPage: pxPage, ownsPrint: ownsPrint };
+
+  var pxVal = function (v) {
+    var m = /^(\d+(?:\.\d+)?)px$/.exec(v || ''); return m ? +m[1] : 0;
+  };
+  var authoredPx = function (el, prop) {
+    if (pxVal(el.style[prop])) return true;
+    var attr = el.getAttribute(prop);
+    if (attr && /^\d+$/.test(attr)) return true;
+    var hit = false;
+    eachRule(function (r) {
+      if (hit || r.type !== 1 || !r.style) return;
+      try { if (el.matches(r.selectorText) && pxVal(r.style[prop])) hit = true; } catch (e) {}
+    });
+    return hit;
+  };
+
+  var el = document.body, rootPxW = false;
+  for (;;) {
+    var kids = [];
+    for (var c = 0; c < el.children.length; c++) {
+      var t = el.children[c].tagName;
+      if (t !== 'SCRIPT' && t !== 'STYLE' && t !== 'TEMPLATE') kids.push(el.children[c]);
+    }
+    if (kids.length !== 1 || !(kids[0] instanceof HTMLElement)) break;
+    if (STAMP) el.setAttribute('data-om-frame-wrap', '');
+    el = kids[0];
+    rootPxW = authoredPx(el, 'width');
+    if (rootPxW) break;
+  }
+  if (!rootPxW) rootPxW = authoredPx(el, 'width');
+
+  // @page{size:letter} alone is a flowing doc; with a px-width root it's a
+  // fixed sheet pretending to be paper — fall through and size to render.
+  if (paperPage && !rootPxW) {
+    return { kind: 'paper-doc', source: 'inferred', doc: doc, signals: signals,
+      frames: [{ left: 0, top: 0, width: doc.width, height: doc.height }],
+      authored: [{ width: false, height: false }] };
+  }
+
+  var sx = window.scrollX || 0, sy = window.scrollY || 0;
+  var rectOf = function (e) {
+    var r = e.getBoundingClientRect();
+    var oy; try { oy = getComputedStyle(e).overflowY; } catch (err) {}
+    var h = oy === 'visible' ? Math.max(r.height, e.scrollHeight || 0) : r.height;
+    return { left: r.left + sx, top: r.top + sy, width: r.width, height: h };
+  };
+
+  // Multi-frame: off unless the page opts in via data-om-multi-frame on the
+  // stop element — the explicit opt-in is what guards against card grids
+  // and pricing tables that match the geometry but aren't separate
+  // canvases. Two ways to name the frames, explicit first:
+  // 1. Descendants marked data-om-frame-export (the social-frames starter
+  //    marks each asset frame; shells/panels around them are presentation,
+  //    so nesting is expected). Document order.
+  // 2. Fallback, no marked descendants: direct children with an authored px
+  //    width AND height (the original geometry heuristic).
+  // Frames may be different sizes (a gallery mixes 1080×1920 stories with
+  // 728×90 banners); data-om-frame-label rides along for export filenames.
+  if (el.hasAttribute('data-om-multi-frame')) {
+    var visOk = function (e) {
+      var cs; try { cs = getComputedStyle(e); } catch (err) { return false; }
+      return cs.display !== 'none' && cs.visibility !== 'hidden' && cs.position !== 'fixed';
+    };
+    // A frame's crop is its VISUAL box — never the scrollHeight-inflated
+    // rect that rectOf computes for page roots. Shadow-DOM hover controls
+    // (image-slot's Replace bar parks 29px below its host) and similar
+    // escaping UI contribute scrollable overflow to the frame, and the
+    // inflated height both squashes the nominal-size resize and drags
+    // content below the frame into the crop. Zoom-independent; bit every
+    // slot-bearing frame.
+    var frameRectOf = function (e) {
+      var r = e.getBoundingClientRect();
+      return { left: r.left + sx, top: r.top + sy, width: r.width, height: r.height };
+    };
+    var pushCand = function (list, e) {
+      if (!visOk(e)) return;
+      var rc = frameRectOf(e);
+      if (rc.width < 2 || rc.height < 2) return;
+      var lbl = e.getAttribute('data-om-frame-label');
+      if (lbl) rc.label = lbl;
+      list.push(rc);
+    };
+    var cands = [];
+    var marked = el.querySelectorAll('[data-om-frame-export]');
+    if (marked.length) {
+      for (var mk = 0; mk < marked.length; mk++) pushCand(cands, marked[mk]);
+    } else {
+      for (var k = 0; k < el.children.length; k++) {
+        var ch = el.children[k];
+        if (!authoredPx(ch, 'width') || !authoredPx(ch, 'height')) continue;
+        pushCand(cands, ch);
+      }
+    }
+    if (cands.length >= 2) {
+      return { kind: 'multi-frame', source: 'inferred', doc: doc, signals: signals,
+        frames: cands, authored: cands.map(function(){return{width:true,height:true}}) };
+    }
+  }
+
+  if (STAMP) el.setAttribute('data-om-frame', '');
+  return { kind: 'single-canvas', source: 'inferred', doc: doc, signals: signals,
+    frames: [rectOf(el)],
+    authored: [{ width: rootPxW, height: authoredPx(el, 'height') }] };
+})(); } catch (e) {}
+  var frame = null;
+  if (!ownsPrint && __m && __m.kind === 'single-canvas') {
+    var f = __m.frames && __m.frames[0];
+    if (f && f.width >= 200 && f.height >= 200) {
+      frame = f;
+      var fst = document.createElement('style');
+      fst.textContent = '@media print{@page{size:' + Math.ceil(f.width) + 'px ' +
+        Math.ceil(f.height) + 'px;margin:0}' +
+        'html,body,[data-om-frame-wrap]{padding:0!important;margin:0!important;background:none!important}' +
+        '[data-om-frame]{margin:0!important}}';
+      document.body.appendChild(fst);
+    }
+  }
+  // Relax break-inside on oversized elements. An element taller than a
+  // printable page can't honor break-inside: avoid — browsers either overflow
+  // it or push it whole to the next page, leaving a blank gap, then break it
+  // anyway at an arbitrary point. After the final layout (content revealed,
+  // animations jumped), find elements taller than a page that still compute
+  // break-inside: avoid and reset them to auto, so the browser breaks them at
+  // their children's boundaries instead (children keep their own avoid). PAGE_PX
+  // is a conservative portrait estimate at 96 CSS px/in — Letter/A4 usable
+  // height minus our 0.5in margins — so only clearly-oversized elements are
+  // touched and under-page elements still stay whole. Skipped for decks (slides
+  // are sized to the page) and for fixed-size canvases (frame set, or an author
+  // px-based @page) — runs as before for flowing docs on letter/A4.
+  try {
+    if (!ds && !frame && !(__m && __m.signals && __m.signals.pxPage)) {
+      const PAGE_PX = 1024;
+      // Our print defaults add a real @page margin only when the source has
+      // no @page of its own; computed style can't tell us (it reports screen
+      // media), so read the injected rule directly.
+      const defaults = document.querySelector('style[data-omelette-print-defaults]');
+      const pageInset = /@page\s*\{[^}]*margin/.test(defaults ? defaults.textContent || '' : '');
+      const SEL = 'section,article,figure,table,pre,blockquote,[class~="card" i],[class~="page" i],[class~="sheet" i]';
+      for (const el of document.body.querySelectorAll(SEL)) {
+        if (el instanceof HTMLElement && el.offsetHeight > PAGE_PX) {
+          el.setAttribute('data-om-oversized', '');
+          // Fake-paged docs simulate sheets with over-tall break-after:page
+          // boxes; honoring the break spills half-blank pages and ends a
+          // colored box mid-sheet. Flow them, and (only when we own the page
+          // inset) drop the redundant padding/background via the rule below.
+          const cs = getComputedStyle(el);
+          // An owns-print doc's forced breaks are intentional sheet
+          // boundaries, never fake-paged simulation — don't strip them.
+          // The break-inside relaxation above still applies: avoid on a
+          // >page element is impossible to honor whoever authored it.
+          if (
+            !ownsPrint &&
+            (cs.breakAfter === 'page' || cs.pageBreakAfter === 'always')
+          ) {
+            el.setAttribute('data-om-fakepage', '');
+          }
+        }
+      }
+      const ost = document.createElement('style');
+      ost.textContent = '@media print{' +
+        '[data-om-oversized]{break-inside:auto !important;page-break-inside:auto !important}' +
+        '[data-om-fakepage]{break-after:auto !important;page-break-after:auto !important}' +
+        (pageInset ? '[data-om-fakepage]{padding:0 !important;background:none !important}' : '') +
+        '}';
+      document.head.appendChild(ost);
+    }
+  } catch (e) {}
+  // macOS Preview renders Skia-PDF Luminosity soft-masks as opaque grey boxes;
+  // swap the CSS that triggers them for Preview-safe forms.
+  try {
+    for (const el of document.body.querySelectorAll('*')) {
+      const cs = getComputedStyle(el);
+
+      if (cs.boxShadow !== 'none' && cs.filter === 'none') {
+        const outs = [], kept = [];
+        for (const s of cs.boxShadow.split(/,(?![^(]*[)])/)) {
+          const t = s.trim();
+          const m = t.match(/^(rgba?[(][^)]+[)]) (-?[0-9.]+px) (-?[0-9.]+px) ([0-9.]+px) -?[0-9.]+px$/);
+          if (m && parseFloat(m[4]) > 0) outs.push('drop-shadow(' + m[2] + ' ' + m[3] + ' ' + m[4] + ' ' + m[1] + ')');
+          else kept.push(t);
+        }
+        if (outs.length) {
+          el.style.setProperty('filter', outs.join(' '), 'important');
+          el.style.setProperty('box-shadow', kept.join(', ') || 'none', 'important');
+        }
+      }
+
+      const mask = cs.maskImage && cs.maskImage !== 'none' ? cs.maskImage : cs.webkitMaskImage;
+      if (mask && mask !== 'none' && cs.filter === 'none') el.style.setProperty('filter', 'opacity(1)', 'important');
+    }
+  } catch (e) {}
+  mark('print-calling');
+  setTimeout(() => { try { window.print(); } catch (e) {} }, 200);
+})();
+</script>
+</body>
+</html>

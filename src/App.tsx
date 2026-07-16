@@ -11,11 +11,13 @@ import { PricingSection } from "./features/pricing/PricingSection";
 import { FinalCta } from "./features/cta/FinalCta";
 import { AgentDetailModal } from "./features/agent-detail/AgentDetailModal";
 import { useAgentModal } from "./features/agent-detail/useAgentModal";
+import { useHashScroll } from "./hooks/useHashScroll";
 import { navLinks, navCta } from "./data/navLinks";
 import { footerLinks, footerCopyright } from "./data/footerLinks";
 
 function App() {
   const { openAgentId, openAgent, closeAgent } = useAgentModal();
+  useHashScroll();
 
   return (
     <>
